@@ -1307,5 +1307,28 @@
    "https://ambcrypto.com/abraxas-capital-left-hyperliquid-and-moved-over-1b-of-bitcoin-why/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-11-28": {
+  "titles": [
+   "Two Solo Bitcoin Miners Hit $376K in Jackpots as 2026 Tally Reaches 41",
+   "Bitcoin at $60K — Why crowd fear and market positioning tell different stories",
+   "Bitcoin whales accumulate 121,117 BTC as price drops 29.5% in fourth quarter",
+   "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
+   "Bitcoin short-term holders face 25.8% loss, CryptoQuant flags key bottom zone"
+  ],
+  "scores": {
+   "pemahaman": -5,
+   "detail": -2,
+   "bullbear": -4,
+   "mean": -3.6666666666666665
+  },
+  "urls": [
+   "https://news.bitcoin.com/mining/two-solo-bitcoin-miners-hit-376k-in-jackpots-as-2026-tally-reaches-41/",
+   "https://ambcrypto.com/bitcoin-at-60k-why-crowd-fear-and-market-positioning-tell-different-stories/",
+   "https://en.coin-turk.com/bitcoin-whales-accumulate-121117-btc-as-price-drops-29-5yuzde-in-fourth-quarter/?utm_source=rss&utm_medium=rss&utm_campaign=bitcoin-whales-accumulate-121117-btc-as-price-drops-29-5yuzde-in-fourth-quarter",
+   "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
+   "https://en.coin-turk.com/bitcoin-short-term-holders-face-25-8yuzde-loss-cryptoquant-flags-key-bottom-zone/?utm_source=rss&utm_medium=rss&utm_campaign=bitcoin-short-term-holders-face-25-8yuzde-loss-cryptoquant-flags-key-bottom-zone"
+  ],
+  "source": "cryptocompare"
  }
 }

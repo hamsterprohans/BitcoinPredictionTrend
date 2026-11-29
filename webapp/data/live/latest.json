@@ -1,201 +1,201 @@
 {
- "as_of": "2026-11-27",
- "generated_at": "2026-11-28T00:31:35+00:00",
- "close": 59804.12,
- "change_pct": -1.01,
+ "as_of": "2026-11-28",
+ "generated_at": "2026-11-29T00:31:48+00:00",
+ "close": 59332.6,
+ "change_pct": -0.79,
  "inputs": {
-  "news_sentiment": 5.333,
-  "news_sentiment_raw": 5.333,
-  "headline_count": 39,
-  "fear_greed_index": 12.0
+  "news_sentiment": -3.667,
+  "news_sentiment_raw": -3.667,
+  "headline_count": 44,
+  "fear_greed_index": 10.0
  },
  "horizons": {
   "1": {
-   "prob": 0.6057047843933105,
+   "prob": 0.6027121543884277,
    "threshold": 0.4768124222755432,
    "direction": "NAIK",
-   "target_date": "2026-11-28"
+   "target_date": "2026-11-29"
   },
   "3": {
-   "prob": 0.5321117838223776,
+   "prob": 0.5320552786191305,
    "threshold": 0.5177493095397949,
    "direction": "NAIK",
-   "target_date": "2026-11-30"
+   "target_date": "2026-12-01"
   },
   "5": {
-   "prob": 0.4933748741944631,
+   "prob": 0.4925076464811961,
    "threshold": 0.47828808426856995,
    "direction": "NAIK",
-   "target_date": "2026-12-02"
+   "target_date": "2026-12-03"
   },
   "7": {
-   "prob": 0.49513305226961773,
+   "prob": 0.49378304680188495,
    "threshold": 0.47223278880119324,
    "direction": "NAIK",
-   "target_date": "2026-12-04"
+   "target_date": "2026-12-05"
   },
   "15": {
-   "prob": 0.4446349839369456,
+   "prob": 0.4414462447166443,
    "threshold": 0.45957493782043457,
    "direction": "TURUN",
-   "target_date": "2026-12-12"
+   "target_date": "2026-12-13"
   },
   "20": {
-   "prob": 0.46934714913368225,
+   "prob": 0.4708974063396454,
    "threshold": 0.4715519845485687,
    "direction": "TURUN",
-   "target_date": "2026-12-17"
+   "target_date": "2026-12-18"
   },
   "25": {
-   "prob": 0.46112602949142456,
+   "prob": 0.4641943871974945,
    "threshold": 0.4579542577266693,
    "direction": "NAIK",
-   "target_date": "2026-12-22"
+   "target_date": "2026-12-23"
   },
   "30": {
-   "prob": 0.47350621223449707,
+   "prob": 0.4756111303965251,
    "threshold": 0.4812179505825043,
    "direction": "TURUN",
-   "target_date": "2026-12-27"
+   "target_date": "2026-12-28"
   },
   "35": {
-   "prob": 0.46874502301216125,
+   "prob": 0.47005120913187665,
    "threshold": 0.42857804894447327,
    "direction": "NAIK",
-   "target_date": "2027-01-01"
+   "target_date": "2027-01-02"
   }
  },
  "explain": {
   "headlines": [
    {
-    "title": "VTB Opens Bitcoin (BTC) Trading on November 27 After US Sanctions Blacklist",
-    "url": "https://en.coinotag.com/vtb-opens-bitcoin-btc-trading-november-27-us-sanctions-blacklist",
+    "title": "Two Solo Bitcoin Miners Hit $376K in Jackpots as 2026 Tally Reaches 41",
+    "url": "https://news.bitcoin.com/mining/two-solo-bitcoin-miners-hit-376k-in-jackpots-as-2026-tally-reaches-41/",
     "tone": "bullish"
    },
    {
-    "title": "Michael Saylor Backs Bitcoin (BTC) Savings Case With 851,305 BTC",
-    "url": "https://en.coinotag.com/saylor-defends-bitcoin-btc-savings-tucker-critic",
+    "title": "Bitcoin at $60K — Why crowd fear and market positioning tell different stories",
+    "url": "https://ambcrypto.com/bitcoin-at-60k-why-crowd-fear-and-market-positioning-tell-different-stories/",
     "tone": "bullish"
    },
    {
-    "title": "Scaramucci claims JPMorgan could spend up to $1 billion building Bitcoin business",
-    "url": "https://en.coin-turk.com/scaramucci-claims-jpmorgan-could-spend-up-to-1-billion-building-bitcoin-business/?utm_source=rss&utm_medium=rss&utm_campaign=scaramucci-claims-jpmorgan-could-spend-up-to-1-billion-building-bitcoin-business",
+    "title": "Bitcoin whales accumulate 121,117 BTC as price drops 29.5% in fourth quarter",
+    "url": "https://en.coin-turk.com/bitcoin-whales-accumulate-121117-btc-as-price-drops-29-5yuzde-in-fourth-quarter/?utm_source=rss&utm_medium=rss&utm_campaign=bitcoin-whales-accumulate-121117-btc-as-price-drops-29-5yuzde-in-fourth-quarter",
     "tone": "bullish"
    },
    {
-    "title": "Alphafractal's Joao Wedson Calls Bitcoin (BTC) Quantum Fears Largely FUD",
-    "url": "https://en.coinotag.com/alphafractal-wedson-bitcoin-quantum-fears-fud",
-    "tone": "bullish"
+    "title": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
+    "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
+    "tone": "bearish"
    },
    {
-    "title": "Abraxas Capital left Hyperliquid and moved over $1B of Bitcoin — Why?",
-    "url": "https://ambcrypto.com/abraxas-capital-left-hyperliquid-and-moved-over-1b-of-bitcoin-why/",
+    "title": "Bitcoin short-term holders face 25.8% loss, CryptoQuant flags key bottom zone",
+    "url": "https://en.coin-turk.com/bitcoin-short-term-holders-face-25-8yuzde-loss-cryptoquant-flags-key-bottom-zone/?utm_source=rss&utm_medium=rss&utm_campaign=bitcoin-short-term-holders-face-25-8yuzde-loss-cryptoquant-flags-key-bottom-zone",
     "tone": "bearish"
    }
   ],
   "news_view": {
-   "role": "Sentimen berita berpengaruh -1,2 poin persentase pada skor model, mendorongnya ke arah turun, berlawanan dengan arah prediksi (urutan ke-7 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
+   "role": "Sentimen berita berpengaruh -1,6 poin persentase pada skor model, mendorongnya ke arah turun, berlawanan dengan arah prediksi (urutan ke-4 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
    "summary": {
-    "text": "Abraxas Capital telah meninggalkan platform Hyperliquid dan memindahkan sejumlah besar Bitcoin dari sana. Berita ini melaporkan perpindahan dana tersebut tanpa menjelaskan alasan spesifik di balik keputusan tersebut.",
+    "text": "BlackRock memimpin keluarnya dana dari Bitcoin ETF dalam jumlah besar, sementara pemegang Bitcoin jangka pendek mengalami kerugian signifikan dengan indikator teknis menunjukkan zona support potensial.",
     "source": "llm"
    },
    "digest": {
-    "text": "Sejumlah perkembangan terjadi seputar Bitcoin hari ini, mulai dari pembukaan perdagangan Bitcoin oleh VTB setelah situasi sanksi AS, hingga tokoh-tokoh terkemuka seperti Michael Saylor yang menunjukkan kepercayaan besar terhadap Bitcoin dengan jumlah holding yang signifikan. Di sisi lain, ada spekulasi bahwa JPMorgan berpotensi mengembangkan bisnis Bitcoin dalam skala besar, sementara berbagai pendapat muncul tentang kekhawatiran teknis terhadap Bitcoin dan pergerakan dana besar antar platform. Nada pemberitaan hari ini cenderung campuran, menggabungkan berita tentang ekspansi dan dukungan industri dengan isu-isu teknis dan pergerakan modal.",
+    "text": "Berita Bitcoin hari ini melaporkan sejumlah peristiwa yang beragam di pasar, mulai dari pencapaian penambang solo yang berhasil meraih jackpot, hingga aktivitas akumulasi Bitcoin dalam skala besar oleh sejumlah pihak. Sejalan dengan itu, dilaporkan juga terjadi arus keluar dana signifikan dari produk Bitcoin ETF, sementara pemegang Bitcoin jangka pendek mengalami kerugian. Nada pemberitaan hari ini bersifat campuran, menunjukkan dinamika pasar yang kompleks dengan beberapa aktivitas positif di sisi penambang dan akumulasi, namun diimbangi oleh tekanan harga dan arus keluar investasi.",
     "source": "llm"
    }
   },
   "sentiment": {
    "has_news": true,
    "scores": {
-    "pemahaman": 6,
-    "detail": 5,
-    "bullbear": 5,
-    "mean": 5.333333333333333
+    "pemahaman": -5,
+    "detail": -2,
+    "bullbear": -4,
+    "mean": -3.6666666666666665
    },
-   "used": 5.333333333333333
+   "used": -3.6666666666666665
   },
   "contributions": [
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "delta_pp": 7.026
+    "delta_pp": 7.268
    },
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "delta_pp": 6.515
+    "delta_pp": 5.321
    },
    {
     "feature": "MACD",
     "label": "MACD",
-    "delta_pp": 3.761
-   },
-   {
-    "feature": "MACD_Histogram",
-    "label": "Histogram MACD",
-    "delta_pp": 2.002
-   },
-   {
-    "feature": "daily_return",
-    "label": "Return harian",
-    "delta_pp": 1.809
-   },
-   {
-    "feature": "MA7",
-    "label": "Rata-rata harga 7 hari",
-    "delta_pp": 1.241
+    "delta_pp": 4.769
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "delta_pp": -1.159
+    "delta_pp": -1.563
+   },
+   {
+    "feature": "MACD_Histogram",
+    "label": "Histogram MACD",
+    "delta_pp": 1.455
+   },
+   {
+    "feature": "daily_return",
+    "label": "Return harian",
+    "delta_pp": 1.307
    },
    {
     "feature": "BB_width",
     "label": "Lebar Bollinger",
-    "delta_pp": -1.094
-   },
-   {
-    "feature": "Vol_30",
-    "label": "Volatilitas 30 hari",
-    "delta_pp": -0.706
+    "delta_pp": -0.894
    },
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "delta_pp": -0.511
+    "delta_pp": -0.742
+   },
+   {
+    "feature": "Vol_30",
+    "label": "Volatilitas 30 hari",
+    "delta_pp": -0.653
    },
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "delta_pp": -0.492
+    "delta_pp": -0.593
    },
    {
-    "feature": "fear_greed_index_scaled",
-    "label": "Fear & Greed Index",
-    "delta_pp": 0.189
+    "feature": "MA7",
+    "label": "Rata-rata harga 7 hari",
+    "delta_pp": 0.263
    },
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "delta_pp": 0.185
+    "delta_pp": 0.126
+   },
+   {
+    "feature": "fear_greed_index_scaled",
+    "label": "Fear & Greed Index",
+    "delta_pp": -0.031
    }
   ],
   "features": [
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "value": -0.010118010311799153,
-    "value_text": "-1,01%",
-    "percentile": 30,
+    "value": -0.007884352811797002,
+    "value_text": "-0,79%",
+    "percentile": 32,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "value": 60393.90429017741,
-    "value_text": "US$60.394",
+    "value": 60281.04532228144,
+    "value_text": "US$60.281",
     "percentile": 98,
     "category": "tinggi",
     "outside_train_range": false
@@ -203,8 +203,8 @@
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "value": 69174.5441107405,
-    "value_text": "US$69.175",
+    "value": 68545.84984271303,
+    "value_text": "US$68.546",
     "percentile": 100,
     "category": "tinggi",
     "outside_train_range": true
@@ -212,8 +212,8 @@
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "value": 77321.54579704556,
-    "value_text": "US$77.322",
+    "value": 77117.58366100705,
+    "value_text": "US$77.118",
     "percentile": 100,
     "category": "tinggi",
     "outside_train_range": true
@@ -221,17 +221,17 @@
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "value": 0.015496954984616536,
-    "value_text": "1,55%",
-    "percentile": 16,
+    "value": 0.013251393635650862,
+    "value_text": "1,33%",
+    "percentile": 12,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "value": 0.024352688734998556,
-    "value_text": "2,44%",
+    "value": 0.02378879748551672,
+    "value_text": "2,38%",
     "percentile": 22,
     "category": "rendah",
     "outside_train_range": false
@@ -239,8 +239,8 @@
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "value": 26.383450886197153,
-    "value_text": "26,4",
+    "value": 25.57477332228183,
+    "value_text": "25,6",
     "percentile": 2,
     "category": "rendah",
     "outside_train_range": false
@@ -248,8 +248,8 @@
    {
     "feature": "MACD",
     "label": "MACD",
-    "value": -4435.604844720539,
-    "value_text": "US$-4.435,6",
+    "value": -4331.370980951178,
+    "value_text": "US$-4.331,4",
     "percentile": 0,
     "category": "rendah",
     "outside_train_range": false
@@ -257,52 +257,52 @@
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "value": -4460.271383922154,
-    "value_text": "US$-4.460,3",
+    "value": -4434.491303327959,
+    "value_text": "US$-4.434,5",
     "percentile": 0,
     "category": "rendah",
-    "outside_train_range": true
+    "outside_train_range": false
    },
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "value": 24.666539201614796,
-    "value_text": "US$+24,7",
-    "percentile": 56,
-    "category": "sedang",
+    "value": 103.12032237678068,
+    "value_text": "US$+103,1",
+    "percentile": 74,
+    "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "BB_width",
     "label": "Lebar Bollinger",
-    "value": 0.3474905398229594,
-    "value_text": "34,7%",
-    "percentile": 82,
+    "value": 0.3289969803243556,
+    "value_text": "32,9%",
+    "percentile": 80,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "value": 5.333333333333333,
-    "value_text": "+5,33",
-    "percentile": 91,
-    "category": "tinggi",
+    "value": -3.6666666666666665,
+    "value_text": "-3,67",
+    "percentile": 6,
+    "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "fear_greed_index_scaled",
     "label": "Fear & Greed Index",
-    "value": 0.12,
-    "value_text": "12 dari 100",
-    "percentile": 3,
+    "value": 0.1,
+    "value_text": "10 dari 100",
+    "percentile": 1,
     "category": "rendah",
     "outside_train_range": false
    }
   ],
   "level": "tinggi",
   "narrative": {
-   "text": "Model penelitian memprediksi Bitcoin akan NAIK pada 28 November 2026, dengan skor probabilitas 0,6057 yang menunjukkan tingkat keyakinan tinggi. Dua fitur utama paling memengaruhi prediksi ini: rata-rata harga 90 hari (US$77.322) memberikan pengaruh +7,0 poin persentase, dan sinyal MACD (US$-4.460,3) berkontribusi +6,5 poin persentase. Namun, hasil ini tidak pasti dan bisa keliru. Model belum terbukti lebih baik dari tebakan acak. Ini bukan saran investasi.",
+   "text": "Model penelitian memprediksi Bitcoin mengalami pergerakan NAIK pada 29 November 2026, dengan skor probabilitas 0,6027 dan tingkat keyakinan tinggi. Fitur paling berpengaruh adalah rata-rata harga 90 hari sebesar US$77.118 dengan pengaruh +7,3 poin persentase, diikuti sinyal MACD dengan pengaruh +5,3 poin persentase. Namun, hasil ini tidak pasti dan bisa keliru. Model belum terbukti lebih baik dari tebakan acak. Ini bukan saran investasi.",
    "source": "llm",
    "attempts": 1,
    "temperature": null
