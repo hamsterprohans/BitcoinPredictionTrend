@@ -1330,5 +1330,28 @@
    "https://en.coin-turk.com/bitcoin-short-term-holders-face-25-8yuzde-loss-cryptoquant-flags-key-bottom-zone/?utm_source=rss&utm_medium=rss&utm_campaign=bitcoin-short-term-holders-face-25-8yuzde-loss-cryptoquant-flags-key-bottom-zone"
   ],
   "source": "cryptocompare"
+ },
+ "2026-11-29": {
+  "titles": [
+   "Adam Back Dismisses AI Threat to Bitcoin (BTC) for Second Time in 3 Days",
+   "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
+   "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
+   "Crocs Stock Rallies 89% in 2026, Beating Bitcoin and Gold",
+   "If It’s True That AI Has Cracked the RSA-2048 Encryption System, How Will Bitcoin Be Affected?"
+  ],
+  "scores": {
+   "pemahaman": -3,
+   "detail": -2,
+   "bullbear": -3,
+   "mean": -2.6666666666666665
+  },
+  "urls": [
+   "https://en.coinotag.com/adam-back-dismisses-ai-threat-bitcoin-btc-second-time",
+   "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/",
+   "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/",
+   "https://en.coinotag.com/crocs-stock-rally-2026-beats-bitcoin-gold",
+   "https://en.bitcoinsistemi.com/if-it-s-true-that-ai-has-cracked-the-rsa-2048-encryption-system-how-will-bitcoin-be-affected/"
+  ],
+  "source": "cryptocompare"
  }
 }
