@@ -1376,5 +1376,28 @@
    "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-01": {
+  "titles": [
+   "Bitcoin Selling Pressure Fades as Glassnode Spots Bottoming Signs",
+   "Strategy's Bitcoin (BTC) Treasury Grows 180,000 in 2026, Outpacing Mining Supply",
+   "Bitcoin stages rebound, tops $60k after falling on Anthropic cryptography fears",
+   "Bitcoin Rebounds as Risk Appetite Improves, but Recovery Faces Hurdles",
+   "Anthropic’s AI Breakthrough: Is Bitcoin at Risk?"
+  ],
+  "scores": {
+   "pemahaman": 5,
+   "detail": 4,
+   "bullbear": 5,
+   "mean": 4.666666666666667
+  },
+  "urls": [
+   "https://news.bitcoin.com/market-updates/bitcoin-selling-pressure-fades-glassnode-spots-bottoming-signs/",
+   "https://en.coinotag.com/strategy-bitcoin-treasury-grows-180000-outpacing-supply",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485",
+   "https://www.investing.com/analysis/bitcoin-rebounds-as-risk-appetite-improves-but-recovery-faces-hurdles-200692632",
+   "https://www.investing.com/analysis/anthropics-ai-breakthrough-is-bitcoin-at-risk-200692610"
+  ],
+  "source": "cryptocompare"
  }
 }
