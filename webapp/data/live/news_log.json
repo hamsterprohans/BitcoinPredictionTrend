@@ -1399,5 +1399,28 @@
    "https://www.investing.com/analysis/anthropics-ai-breakthrough-is-bitcoin-at-risk-200692610"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-02": {
+  "titles": [
+   "Bitcoin (BTC) Spot ETF Outflows Reach $2.4B Across Six Trading Sessions",
+   "Mt. Gox Still Holds 34,387.51 Bitcoin (BTC), On-Chain Data Shows",
+   "$99B Fed liquidity sparks Bitcoin hopes – Yet THESE warning signs remain",
+   "GoMining buys $7M Texas Bitcoin mine as rivals pivot to AI",
+   "Bitcoin languishes below $60k as December’s positive start fades out"
+  ],
+  "scores": {
+   "pemahaman": -4,
+   "detail": -2,
+   "bullbear": -4,
+   "mean": -3.3333333333333335
+  },
+  "urls": [
+   "https://en.coinotag.com/bitcoin-btc-etf-outflows-2-4b-six-sessions",
+   "https://en.coinotag.com/mt-gox-still-holds-34387-51-bitcoin-btc",
+   "https://ambcrypto.com/99b-fed-liquidity-sparks-bitcoin-hopes-yet-these-warning-signs-remain/",
+   "https://www.cryptopolitan.com/gomining-buys-7m-texas-bitcoin-mine/",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428"
+  ],
+  "source": "cryptocompare"
  }
 }
