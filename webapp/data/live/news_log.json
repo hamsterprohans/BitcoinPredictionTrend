@@ -1422,5 +1422,28 @@
    "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-03": {
+  "titles": [
+   "DGI: Bitcoin (BTC) Funding Rate Slid to 2.24% Annualized in November",
+   "9 Bitcoin Developers Make Joint Statement Prioritizing Quantum Defense",
+   "Bitcoin Could Be Near a Turning Point as Whale Activity and Active Addresses Climb",
+   "Bitcoin pares losses, rebounding slightly after tumbling to lowest since Feb 2024",
+   "Bitcoin (BTC) Developers Set January 2027 Deadline for Post-Quantum Signature Proposals"
+  ],
+  "scores": {
+   "pemahaman": 2,
+   "detail": 3,
+   "bullbear": 4,
+   "mean": 3.0
+  },
+  "urls": [
+   "https://en.coinotag.com/bitcoin-funding-rate-2-24-november-dgi",
+   "https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/",
+   "https://cryptopotato.com/bitcoin-could-be-near-a-turning-point-as-whale-activity-and-active-addresses-climb/",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
+   "https://en.coinotag.com/bitcoin-btc-developers-post-quantum-signature-proposals-january-2027"
+  ],
+  "source": "cryptocompare"
  }
 }
