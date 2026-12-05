@@ -1445,5 +1445,28 @@
    "https://en.coinotag.com/bitcoin-btc-developers-post-quantum-signature-proposals-january-2027"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-04": {
+  "titles": [
+   "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets",
+   "Standard Chartered Cuts Bitcoin (BTC) End-2026 Target to $60,000",
+   "Bitcoin sits about 65% under its $126,080 peak as the sell-off deepens",
+   "Cathie Wood's ARK Invest Adds $36.8 Million in Bitcoin (BTC) ETF and Crypto Stocks",
+   "Bitcoin Crashes to $42K, Lowest Since February 2024, as Leveraged Dip Buyers Get Wiped Out"
+  ],
+  "scores": {
+   "pemahaman": -7,
+   "detail": -4,
+   "bullbear": -6,
+   "mean": -5.666666666666667
+  },
+  "urls": [
+   "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/",
+   "https://en.coinotag.com/standard-chartered-cuts-bitcoin-end-2026-target-60000",
+   "https://www.cryptopolitan.com/bitcoin-44000-65-below-october-2025-record/",
+   "https://en.coinotag.com/ark-invest-36-8m-bitcoin-btc-etf-crypto-stocks",
+   "https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/"
+  ],
+  "source": "cryptocompare"
  }
 }
