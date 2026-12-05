@@ -3,8 +3,7 @@ import json
 
 import pytest
 
-from scripts.summarize_feedback import (ANSWER_KEY, load_questions, main, render_html, segment_summary, summarize,
-                                        sus_score, understanding_score)
+from scripts.summarize_feedback import ANSWER_KEY, load_questions, main, render_html, segment_summary, summarize, sus_score, understanding_score
 
 
 def write_csv(path, rows, version=2, versions=None):

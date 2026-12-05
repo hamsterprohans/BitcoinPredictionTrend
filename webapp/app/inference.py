@@ -68,7 +68,7 @@ class Predictor:
                 f"Artefak model belum lengkap di {path}. Belum ada: {', '.join(missing)}. "
                 "Ekspor dari notebook (10) dengan sel pada README (bagian 'Ekspor artefak dari notebook (10)'), "
                 "lalu taruh hasilnya di folder itu (model_F.keras di subfolder models/).")
-        scaler = pickle.load(open(path / "scaler.pkl", "rb"))
+        scaler = pickle.load(open(path / "scaler.pkl", "rb"))  # noqa: S301 - artefak buatan sendiri dari notebook, bukan masukan pengguna
         load = keras.saving.load_model
         models = {1: [load(path / "models" / "model_F.keras")]}
         thresholds = {1: float(json.load(open(path / "threshold_beku.json"))["THRESHOLD_OPTIMAL"])}

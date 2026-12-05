@@ -1,7 +1,6 @@
 import pytest
 
 from app.explain import FEATURE_LABELS
-from tests.e2e.conftest import BASE_NOW
 
 pytestmark = pytest.mark.e2e
 
@@ -106,7 +105,7 @@ def test_glossary_is_one_alphabetical_list_with_a_heading_per_letter(page, serve
     page.goto(server + "/")
     groups = page.locator("#sec-glossary .gloss-group")
     letters = [g.locator("h3").inner_text().strip() for g in groups.all()]
-    assert letters == sorted(letters) and all(len(l) == 1 and l.isalpha() for l in letters)      # A, D, F, ... berurutan
+    assert letters == sorted(letters) and all(len(x) == 1 and x.isalpha() for x in letters)      # A, D, F, ... berurutan
     assert len(set(letters)) == len(letters)
     flat = []
     for g in groups.all():

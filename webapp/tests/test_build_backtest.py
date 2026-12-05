@@ -1,8 +1,7 @@
-import numpy as np
 import pandas as pd
 import pytest
 
-from app.backtest import FEE, GRID, buy_and_hold, daily_returns, select_threshold, sensitivity, simulate
+from app.backtest import FEE, GRID, buy_and_hold, select_threshold, sensitivity, simulate
 from scripts.build_backtest import build_backtest_outputs
 from scripts.build_retro import assemble_table, build_outputs, predict_split, split_table
 from tests.factories import FakeRetroModel, fit_scaler, synthetic_retro_inputs

@@ -4,14 +4,25 @@ Pemakaian: python -m scripts.build_backtest
 Ambang trading dipilih dari grid 0,05-0,90 yang memaksimalkan modal akhir pada data VALIDASI, lalu disimulasikan pada data UJI
 (periode dan prediksi yang sama dengan dashboard retrospektif; selisih probabilitas dilaporkan).
 """
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import numpy as np
 import pandas as pd
 
 from app import config
-from app.backtest import (CAPITAL, FEE, buy_and_hold, check_not_collapsed, daily_returns, equity_curve, select_threshold, sensitivity,
-                          sharpe_diff_ci, shift_test, simulate)
+from app.backtest import (
+    CAPITAL,
+    FEE,
+    buy_and_hold,
+    check_not_collapsed,
+    daily_returns,
+    equity_curve,
+    select_threshold,
+    sensitivity,
+    sharpe_diff_ci,
+    shift_test,
+    simulate,
+)
 from app.store import atomic_write_json, read_json
 from scripts.build_retro import NB_END, NB_START, assemble_table, predict_split, split_table
 
@@ -65,7 +76,7 @@ def build_backtest_outputs(prices, sent3, news, fg, scaler, model, threshold, *,
     r_hold = daily_returns(np.ones(len(test_ret)), test_ret, fee)
     return {
         "version": 2, "fee_per_side": fee,
-        "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "strategy": "long-only", "capital": capital, "costs": COSTS,
         "period": {"start": dates[0], "end": dates[-1], "n_days": len(dates)},
         "classification_threshold": threshold,
@@ -96,7 +107,7 @@ def main(argv=None):
     try:
         pred = Predictor.from_artifacts()
     except RuntimeError as e:
-        raise SystemExit(str(e))
+        raise SystemExit(str(e)) from None
     out = build_backtest_outputs(
         read_price_tsv(config.SEED_PRICE_TSV), pd.read_csv(data / "sentiment_cache_new.csv"),
         pd.read_csv(data / "news_bitcoin_clean.csv", usecols=["date", "title", "source"]),

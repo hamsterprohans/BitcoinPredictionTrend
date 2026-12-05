@@ -4,18 +4,17 @@ import re
 import threading
 import time
 from contextlib import asynccontextmanager
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Literal
 
+import pandas as pd
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 from . import config, sources
-import pandas as pd
-
 from .features import chart_frame, compute_features, resample_prices
 from .store import frame_to_columns, read_json
 
@@ -33,7 +32,7 @@ def _default_fetch_live() -> float:
 
 
 def create_app(live_dir=config.LIVE_DIR, content_dir=config.CONTENT_DIR,
-               static_dir=config.STATIC_DIR, now=lambda: datetime.now(timezone.utc),
+               static_dir=config.STATIC_DIR, now=lambda: datetime.now(UTC),
                fetch_live=_default_fetch_live, monotonic=time.monotonic) -> FastAPI:
     live_dir, content_dir, static_dir = Path(live_dir), Path(content_dir), Path(static_dir)
 
@@ -58,7 +57,7 @@ def create_app(live_dir=config.LIVE_DIR, content_dir=config.CONTENT_DIR,
         evidence = read_json(content_dir / "multihorizon_evidence.json", {})
         for h, v in d["horizons"].items():
             v["evidence"] = evidence.get(h)
-        d["age_days"] = (now().astimezone(timezone.utc).date()
+        d["age_days"] = (now().astimezone(UTC).date()
                          - datetime.fromisoformat(d["as_of"]).date()).days
         return d
 
@@ -91,9 +90,9 @@ def create_app(live_dir=config.LIVE_DIR, content_dir=config.CONTENT_DIR,
             try:
                 price = float(fetch_live())
             except Exception:  # noqa: BLE001 - upstream apa pun gagal: jangan kirim angka lama sebagai "live"
-                raise HTTPException(503, "Harga live tidak tersedia")
+                raise HTTPException(503, "Harga live tidak tersedia") from None
             v = {"price": round(price, 2), "source": "Coinbase",
-                 "fetched_at": now().astimezone(timezone.utc).isoformat(timespec="seconds")}
+                 "fetched_at": now().astimezone(UTC).isoformat(timespec="seconds")}
             live_cache.update(t=t, v=v)
             return v
 

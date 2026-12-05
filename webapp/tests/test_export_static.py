@@ -1,14 +1,13 @@
 import json
 import re
-from datetime import datetime, timezone
-from pathlib import Path
+from datetime import UTC, datetime
 
 from app import config
 from app.main import create_app
 from scripts.export_static import export_static
 from tests.factories import seed_live_dir, seed_retro
 
-NOW = datetime(2026, 10, 15, 3, 0, tzinfo=timezone.utc)
+NOW = datetime(2026, 10, 15, 3, 0, tzinfo=UTC)
 
 
 def build(tmp_path, base="/sub"):

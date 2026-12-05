@@ -1,7 +1,7 @@
 import asyncio
 import logging
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 
 log = logging.getLogger("scheduler")
 
@@ -36,6 +36,6 @@ def run_with_retries(run, sleep=time.sleep, max_retries: int = 6, delay: int = 3
 
 async def run_forever():
     while True:
-        now = datetime.now(timezone.utc)
+        now = datetime.now(UTC)
         await asyncio.sleep((next_run_after(now) - now).total_seconds())
         await asyncio.to_thread(run_with_retries, _run_once)

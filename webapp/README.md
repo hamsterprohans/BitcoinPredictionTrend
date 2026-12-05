@@ -155,3 +155,15 @@ Sesuai proposal (Bab 3.1.9): long-only (beli saat prediksi NAIK, tunai saat TURU
 Ambang trading dipilih dari grid 0,05 sampai 0,90 pada data **validasi**, lalu diterapkan ke data uji; pembanding buy and hold. Metrik: total
 return, win rate, rata-rata untung/rugi per transaksi, maximum drawdown, Sharpe (risk-free 0, dianualkan akar 365), tabel kepekaan ambang, pembanding sinyal digeser sirkular (p-value), dan CI 95% selisih Sharpe terhadap buy and hold (bootstrap blok). Strategi yang berada di pasar hampir setiap hari ditandai identik dengan buy and hold.
 Bila hasilnya berubah (model atau data baru), jalankan ulang perintah di atas lalu ekspor situs.
+
+## Pengujian dan keamanan
+
+```bash
+ruff check app scripts tests                                   # gaya + aturan keamanan (bandit)
+python -m pytest -m "not e2e and not slow" --cov               # unit test Python + cakupan
+python -m pytest -m e2e                                        # tes browser (Playwright)
+npm ci && npx vitest run --coverage                            # unit test JavaScript
+```
+
+CI ada di `deploy/ci.yml` (salin ke `.github/workflows/ci.yml` repo publikasi). Pemindaian SonarCloud berjalan otomatis
+setelah rahasia `SONAR_TOKEN` dan variabel `SONAR_ORGANIZATION` serta `SONAR_PROJECT_KEY` dibuat di pengaturan repositori; tanpa itu langkahnya dilewati.

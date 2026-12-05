@@ -3,8 +3,7 @@ import math
 import numpy as np
 import pytest
 
-from app.backtest import (GRID, BacktestError, buy_and_hold, check_not_collapsed, equity_curve, select_threshold, sensitivity,
-                          simulate)
+from app.backtest import GRID, BacktestError, buy_and_hold, check_not_collapsed, equity_curve, select_threshold, sensitivity, simulate
 
 
 def test_simulate_long_only_toy_example_matches_hand_calculation():
@@ -83,7 +82,7 @@ def test_collapse_check_rejects_a_model_that_always_predicts_one_class():
 
 
 # ---- v2: biaya transaksi (fee per sisi), uji sinyal-digeser, CI selisih Sharpe ----
-from app.backtest import FEE, daily_returns, shift_test, sharpe_diff_ci   # noqa: E402
+from app.backtest import FEE, daily_returns, sharpe_diff_ci, shift_test  # noqa: E402
 
 
 def test_default_fee_is_010_percent_cost_plus_005_percent_slippage_per_side():

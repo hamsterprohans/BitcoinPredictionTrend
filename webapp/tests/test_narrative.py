@@ -1,8 +1,7 @@
 import numpy as np
 import pytest
 
-from app.explain import (build_facts, feature_rows, generate_narrative, rank_contributions, template_narrative,
-                         validate)
+from app.explain import build_facts, feature_rows, generate_narrative, rank_contributions, template_narrative, validate
 from app.inference import FEATURE_ORDER
 
 

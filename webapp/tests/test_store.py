@@ -4,8 +4,7 @@ from datetime import date
 import numpy as np
 import pandas as pd
 
-from app.store import (append_news, append_sentiment, atomic_write_json, evaluate_history,
-                       frame_to_columns, load_sentiment_log, read_json, upsert_history)
+from app.store import append_news, append_sentiment, atomic_write_json, evaluate_history, frame_to_columns, load_sentiment_log, read_json, upsert_history
 
 
 def test_atomic_write_and_read(tmp_path):

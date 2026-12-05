@@ -69,13 +69,13 @@ def metrics(actual, pred) -> dict:
 def check_parity(got: dict, expected: dict, tol: float = 0.002) -> None:
     bad = {k: (got[k], expected[k]) for k in ("Accuracy", "F1-Weighted") if abs(got[k] - expected[k]) > tol}
     if bad:
-        raise ParityError("Hasil hitung ulang berbeda dari tabel notebook (toleransi %.3f): " % tol +
+        raise ParityError(f"Hasil hitung ulang berbeda dari tabel notebook (toleransi {tol:.3f}): " +
                           "; ".join(f"{k}: hitung ulang {a:.4f} vs notebook {b:.4f}" for k, (a, b) in bad.items()))
 
 
 import argparse  # noqa: E402
 import os  # noqa: E402
-from datetime import datetime, timezone  # noqa: E402
+from datetime import UTC, datetime  # noqa: E402
 from pathlib import Path  # noqa: E402
 
 from sklearn.metrics import roc_auc_score  # noqa: E402
@@ -144,7 +144,7 @@ def build_outputs(prices, sent3, news, fg, scaler, model, threshold, *, start=NB
         }
     both = len(np.unique(actual)) == 2
     series = {
-        "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "threshold": float(threshold), "n": int(len(rows)), "accuracy": got["Accuracy"],
         "auc": float(roc_auc_score(actual, prob)) if both else None,
         "level_cuts": cuts, "parity": parity,
@@ -199,6 +199,7 @@ def load_fear_greed_full(cache_path, http=None) -> pd.DataFrame:
     if cache_path.exists():
         return pd.read_csv(cache_path, parse_dates=["date"])
     import httpx
+
     from app import sources
     with (http or httpx.Client(timeout=30, follow_redirects=True)) as c:
         df = sources.fetch_fear_greed(c, limit=0)
@@ -224,7 +225,7 @@ def main(argv=None):
         try:
             pred = Predictor.from_artifacts()
         except RuntimeError as e:                              # ArtifactsMissing: pesan jelas, bukan traceback
-            raise SystemExit(str(e))
+            raise SystemExit(str(e)) from None
         abl = read_json(config.CONTENT_DIR / "ablation.json", [])
         row = next((r for r in abl if r.get("Model") == "F"), None)
         expected = {"Accuracy": row["Accuracy"], "F1-Weighted": row["F1-Weighted"]} if row else None
@@ -245,7 +246,7 @@ def main(argv=None):
         try:
             print("narasi baru:", fill_narratives(out_dir, anthropic.Anthropic(api_key=key), redo_template=args.redo_template))
         except explain.FatalAPIError as e:
-            raise SystemExit(f"API Anthropic menolak permintaan: {e}\nIsi saldo atau periksa key, lalu jalankan ulang perintah yang sama (dapat dilanjutkan).")
+            raise SystemExit(f"API Anthropic menolak permintaan: {e}\nIsi saldo atau periksa key, lalu jalankan ulang perintah yang sama (dapat dilanjutkan).") from e
 
 
 if __name__ == "__main__":

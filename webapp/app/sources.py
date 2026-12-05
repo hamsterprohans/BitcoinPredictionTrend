@@ -3,7 +3,7 @@ import email.utils
 import re
 import time
 import xml.etree.ElementTree as ET
-from datetime import date, datetime, timedelta, timezone
+from datetime import UTC, date, datetime, timedelta
 
 import httpx
 import pandas as pd
@@ -145,7 +145,7 @@ def fetch_headlines_cryptocompare(http: httpx.Client, day: date, api_key: str, s
     (menyebut Bitcoin/BTC, bukan sponsor, unik). Hari tanpa judul = galat (dianggap pembatasan), bukan "tidak ada berita".
     """
     import datetime as dt
-    start = int(dt.datetime(day.year, day.month, day.day, tzinfo=dt.timezone.utc).timestamp())
+    start = int(dt.datetime(day.year, day.month, day.day, tzinfo=dt.UTC).timestamp())
     cursor = start + 86400
     seen, out = set(), []
     for _ in range(max_pages):
@@ -215,7 +215,7 @@ MAX_FEED_BYTES = 2_000_000
 
 
 def _rss_items(content: bytes):
-    for it in ET.fromstring(content).iter("item"):
+    for it in ET.fromstring(content).iter("item"):  # noqa: S314 - expat modern membatasi ekspansi entitas dan ElementTree tidak memuat entitas eksternal; hanya feed berita tepercaya
         yield (it.findtext("title") or "").strip(), (it.findtext("link") or "").strip(), it.findtext("pubDate")
 
 
@@ -227,7 +227,7 @@ def fetch_headlines_rss(http: httpx.Client, day: date, feeds: dict | None = None
     hari yang baru berakhir, bukan untuk mengisi hari yang sudah lama.
     """
     feeds = RSS_FEEDS if feeds is None else feeds
-    start = datetime(day.year, day.month, day.day, tzinfo=timezone.utc)
+    start = datetime(day.year, day.month, day.day, tzinfo=UTC)
     end = start + timedelta(days=1)
     found, errors, ok = [], [], 0
     for name, url in feeds.items():
@@ -248,14 +248,14 @@ def fetch_headlines_rss(http: httpx.Client, day: date, feeds: dict | None = None
                 ts = None
             if ts is None or not title:
                 continue
-            ts = (ts.replace(tzinfo=timezone.utc) if ts.tzinfo is None else ts).astimezone(timezone.utc)
+            ts = (ts.replace(tzinfo=UTC) if ts.tzinfo is None else ts).astimezone(UTC)
             if not (start <= ts < end) or not BTC_RE.search(title) or _is_sponsored(title):
                 continue
             found.append((ts, title, link))
     if not ok:
         raise SourceError(f"RSS: semua feed gagal ({'; '.join(errors)})")
     out, seen = [], set()
-    for ts, title, link in sorted(found, key=lambda x: x[0], reverse=True):
+    for _ts, title, link in sorted(found, key=lambda x: x[0], reverse=True):
         if title.casefold() in seen:
             continue
         seen.add(title.casefold())

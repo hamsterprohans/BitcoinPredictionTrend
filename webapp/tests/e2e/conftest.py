@@ -2,7 +2,7 @@ import json
 import socket
 import threading
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime
 
 import pytest
 import uvicorn
@@ -11,7 +11,7 @@ from app import config
 from app.main import create_app
 from tests.factories import seed_live_dir, seed_prices_only, seed_retro
 
-BASE_NOW = datetime(2026, 10, 15, 3, 0, tzinfo=timezone.utc)
+BASE_NOW = datetime(2026, 10, 15, 3, 0, tzinfo=UTC)
 
 
 def _serve(app):

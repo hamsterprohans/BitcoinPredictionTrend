@@ -52,7 +52,7 @@ def test_parity_with_notebook_test_split():
     tsv = config.SEED_PRICE_TSV
     if not pkl.exists() or not tsv.exists():
         pytest.skip("preprocessed.pkl / coin_metrics.tsv tidak ada")
-    test_df = pickle.load(open(pkl, "rb"))["test_df"]
+    test_df = pickle.load(open(pkl, "rb"))["test_df"]  # noqa: S301 - berkas lokal milik proyek
     feats = compute_features(read_price_tsv(tsv))
     m = test_df[["date"] + TECH_FEATURES].merge(
         feats[["date"] + TECH_FEATURES], on="date", suffixes=("_nb", "_web"))

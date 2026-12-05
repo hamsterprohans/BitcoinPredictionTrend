@@ -4,8 +4,7 @@ import httpx
 import pandas as pd
 import pytest
 
-from app.sources import (SourceError, fetch_fear_greed, fetch_headlines,
-                         fetch_prices, read_price_tsv)
+from app.sources import SourceError, fetch_fear_greed, fetch_headlines, fetch_prices, read_price_tsv
 
 
 def client(handler):
@@ -181,7 +180,7 @@ import datetime as _dt  # noqa: E402
 
 
 def _ts(y, m, d, h=0, mi=0):
-    return int(_dt.datetime(y, m, d, h, mi, tzinfo=_dt.timezone.utc).timestamp())
+    return int(_dt.datetime(y, m, d, h, mi, tzinfo=_dt.UTC).timestamp())
 
 
 def _art(ts, title):
@@ -274,13 +273,13 @@ def test_judul_membawa_url_dan_tetap_sama_dengan_str():
 
 
 # ---- sumber cadangan: RSS outlet kripto (gratis, tanpa kunci) ----
-from app.sources import Judul, fetch_headlines_rss   # noqa: E402
+from app.sources import Judul, fetch_headlines_rss  # noqa: E402
 
 DAY = date(2026, 10, 20)
 
 
 def rss(*items):
-    body = "".join(f"<item><title>{t}</title><link>{l}</link><pubDate>{d}</pubDate></item>" for t, l, d in items)
+    body = "".join(f"<item><title>{t}</title><link>{lk}</link><pubDate>{d}</pubDate></item>" for t, lk, d in items)
     return f'<?xml version="1.0"?><rss version="2.0"><channel><title>x</title>{body}</channel></rss>'.encode()
 
 

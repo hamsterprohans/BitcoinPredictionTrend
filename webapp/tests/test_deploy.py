@@ -1,4 +1,3 @@
-from pathlib import Path
 
 import pytest
 import yaml
@@ -8,6 +7,7 @@ from app import config
 WEBAPP = config.WEBAPP
 DEPLOY = WEBAPP / "deploy_artifacts"
 WORKFLOW = WEBAPP / "deploy" / "daily-update.yml"
+CI = WEBAPP / "deploy" / "ci.yml"
 
 
 def test_deploy_artifacts_are_small_and_complete():
@@ -80,7 +80,7 @@ def test_schedule_is_dense_in_the_hours_right_after_the_utc_close():
 
 
 # ---- keamanan rantai pasok: dependensi dan aksi pihak ketiga tak boleh berubah diam-diam saat kunci API terpasang ----
-import re   # noqa: E402
+import re  # noqa: E402
 
 LOCK = WEBAPP / "requirements.lock"
 
@@ -99,8 +99,8 @@ def test_every_action_is_pinned_to_a_full_commit_sha():
 
 def test_lock_pins_every_runtime_requirement_exactly_with_sha256_hashes():
     entries = lock_entries()
-    names = [re.split(r"[<>=\[]", l.strip())[0].lower() for l in (WEBAPP / "requirements.txt").read_text().splitlines()
-             if l.strip() and not l.startswith("#")]
+    names = [re.split(r"[<>=\[]", ln.strip())[0].lower() for ln in (WEBAPP / "requirements.txt").read_text().splitlines()
+             if ln.strip() and not ln.startswith("#")]
     for n in names:
         assert n in entries, f"{n} tidak terkunci"
     assert all(len(re.findall(r"sha256:", h)) >= 1 for _, h in entries.values())
@@ -119,3 +119,15 @@ def test_dependabot_watches_actions_and_python_packages():
     ecos = {u["package-ecosystem"]: u for u in cfg["updates"]}
     assert {"github-actions", "pip"} <= set(ecos)
     assert ecos["pip"]["directory"] == "/webapp" and ecos["github-actions"]["directory"] == "/"
+
+
+def test_ci_workflow_pins_actions_and_never_hardcodes_the_sonar_token():
+    text = CI.read_text()
+    cfg = yaml.safe_load(text)
+    for job in cfg["jobs"].values():
+        for step in job["steps"]:
+            if "uses" in step:
+                assert re.fullmatch(r"[\w.\-]+/[\w.\-]+@[0-9a-f]{40}", step["uses"]), step["uses"]
+    assert cfg["permissions"] == {"contents": "read"}                       # CI tidak perlu menulis ke repositori
+    assert "secrets.SONAR_TOKEN" in text
+    assert not re.search(r"SONAR_TOKEN:\s*[A-Za-z0-9]{20,}", text)          # tidak ada token literal

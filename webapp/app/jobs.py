@@ -5,20 +5,31 @@ Pemakaian: python -m app.jobs [--force]
 import argparse
 import os
 import time
+from collections.abc import Callable
 from dataclasses import dataclass, replace
-from datetime import date, datetime, timedelta, timezone
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
-from typing import Any, Callable, Optional
+from typing import Any
 
 import httpx
 import numpy as np
 import pandas as pd
 
 from . import config
-from .sources import SourceError
 from .features import TECH_FEATURES, assemble_frame, chart_frame, compute_features
-from .store import (append_news, append_sentiment, atomic_write_json, evaluate_history, frame_to_columns, tag_model_version,
-                    load_sentiment_log, read_json, read_news_entry, upsert_history)
+from .sources import SourceError
+from .store import (
+    append_news,
+    append_sentiment,
+    atomic_write_json,
+    evaluate_history,
+    frame_to_columns,
+    load_sentiment_log,
+    read_json,
+    read_news_entry,
+    tag_model_version,
+    upsert_history,
+)
 
 
 @dataclass
@@ -28,11 +39,11 @@ class Deps:
     fetch_prices: Callable[[date], pd.DataFrame]
     fetch_fear_greed: Callable[[], pd.DataFrame]
     fetch_headlines: Callable[[date], list]
-    score: Callable[[list], Optional[float]]
+    score: Callable[[list], float | None]
     predictor: Any
     now: Callable[[], datetime]
-    score_detail: Optional[Callable[[list], Optional[dict]]] = None
-    explainer: Optional[Callable[[dict], Optional[dict]]] = None
+    score_detail: Callable[[list], dict | None] | None = None
+    explainer: Callable[[dict], dict | None] | None = None
 
 
 def with_fallback(primary, secondary):
@@ -121,7 +132,7 @@ def run_prices_only(deps: Deps):
     """Perbarui hanya harga dan data grafik (tanpa sentimen, model, atau API key). Mengembalikan tanggal terakhir."""
     live = deps.live_dir
     live.mkdir(parents=True, exist_ok=True)
-    today = deps.now().astimezone(timezone.utc).date()
+    today = deps.now().astimezone(UTC).date()
     prices = refresh_prices(load_prices(live, deps.seed_tsv), deps.fetch_prices, today)
     prices.to_csv(live / "prices.csv", index=False)
     atomic_write_json(live / "chart.json", frame_to_columns(chart_frame(compute_features(prices))))
@@ -161,7 +172,7 @@ def _compute(deps: Deps, live, prices, as_of):
     raw_today = sent.loc[pd.Timestamp(as_of), "raw"]
     latest = {
         "as_of": as_of.isoformat(),
-        "generated_at": deps.now().astimezone(timezone.utc).isoformat(timespec="seconds"),
+        "generated_at": deps.now().astimezone(UTC).isoformat(timespec="seconds"),
         "close": round(close, 2),
         "change_pct": round((close / prev_close - 1) * 100, 2),
         "inputs": {
@@ -243,7 +254,7 @@ def run_backfill(deps: Deps, as_of):
 def run_daily(deps: Deps, force: bool = False):
     live = deps.live_dir
     live.mkdir(parents=True, exist_ok=True)
-    today = deps.now().astimezone(timezone.utc).date()
+    today = deps.now().astimezone(UTC).date()
 
     prices = refresh_prices(load_prices(live, deps.seed_tsv), deps.fetch_prices, today)
     prices.to_csv(live / "prices.csv", index=False)
@@ -290,7 +301,7 @@ def make_real_deps(patient_mode: bool = False, prices_only: bool = False) -> Dep
         return Deps(live_dir=config.LIVE_DIR, seed_tsv=config.SEED_PRICE_TSV,
                     fetch_prices=lambda start: sources.fetch_prices(http, start),
                     fetch_fear_greed=None, fetch_headlines=None, score=None, predictor=None,
-                    now=lambda: datetime.now(timezone.utc))
+                    now=lambda: datetime.now(UTC))
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         raise RuntimeError("ANTHROPIC_API_KEY belum diset (environment variable atau .env)")
@@ -314,7 +325,7 @@ def make_real_deps(patient_mode: bool = False, prices_only: bool = False) -> Dep
         fetch_fear_greed=lambda: sources.fetch_fear_greed(http, limit=60),
         fetch_headlines=fetch_headlines,
         score=lambda heads: daily_sentiment(llm, heads),
-        predictor=pred, now=lambda: datetime.now(timezone.utc),
+        predictor=pred, now=lambda: datetime.now(UTC),
         score_detail=lambda heads: daily_sentiment_detail(llm, heads), explainer=explainer,
     )
 
@@ -346,8 +357,9 @@ if __name__ == "__main__":
         print("harga terakhir:", run_prices_only(make_real_deps(prices_only=True)))
         raise SystemExit(0)
     if args.fill_urls:
-        from . import sources
         import httpx
+
+        from . import sources
         key = os.environ.get("COINDESK_API_KEY") or os.environ.get("CRYPTOCOMPARE_API_KEY")
         if not key:
             raise SystemExit("COINDESK_API_KEY belum diset (environment variable atau .env)")
@@ -362,6 +374,6 @@ if __name__ == "__main__":
     try:
         deps = make_real_deps(patient_mode=args.patient)
     except RuntimeError as e:
-        raise SystemExit(str(e))
+        raise SystemExit(str(e)) from None
     result = run_daily(deps, force=args.force)
     print("sudah mutakhir" if result is None else f"as_of={result['as_of']} horizons={list(result['horizons'])}")

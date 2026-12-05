@@ -1,6 +1,6 @@
 import pytest
 
-from tests.e2e.conftest import BASE_NOW, collect_errors
+from tests.e2e.conftest import collect_errors
 
 pytestmark = pytest.mark.e2e
 

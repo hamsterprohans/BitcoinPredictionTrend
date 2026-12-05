@@ -41,9 +41,9 @@ def test_parse_mcnemar_from_stream_output():
 
 
 # ---- Protokol 10 seed (Bagian 9g notebook): tabel multi-seed dan Wilcoxon 15 pasangan dengan koreksi Holm ----
-import pandas as pd   # noqa: E402
+import pandas as pd  # noqa: E402
 
-from scripts.export_research import parse_indexed_table, parse_protocol   # noqa: E402
+from scripts.export_research import parse_indexed_table, parse_protocol  # noqa: E402
 
 AGG = pd.DataFrame({"n_seed": [1, 10, 10, 10], "AUC_test_mean": [0.492, 0.488, 0.495, 0.521], "AUC_test_std": [None, 0.016, 0.021, 0.024],
                     "F1w_P1_mean": [0.487, 0.447, 0.437, 0.501], "F1w_P1_std": [None, 0.05, 0.051, 0.042],
@@ -93,9 +93,9 @@ def test_protocol_absent_returns_empty_instead_of_guessing():
 
 
 # ---- gambar diambil dari output notebook terbaru, bukan dari folder artefak lama (angkanya bisa berbeda dari tabel) ----
-import base64   # noqa: E402
+import base64  # noqa: E402
 
-from scripts.export_research import extract_figures   # noqa: E402
+from scripts.export_research import extract_figures  # noqa: E402
 
 PNG = base64.b64encode(b"\x89PNG\r\n\x1a\nfake").decode()
 
@@ -117,7 +117,7 @@ def test_figures_are_written_from_notebook_outputs_and_missing_ones_are_reported
 
 
 # ---- permutation importance dari output notebook (CSV artefak bisa berasal dari run lain) ----
-from scripts.export_research import parse_permutation   # noqa: E402
+from scripts.export_research import parse_permutation  # noqa: E402
 
 PERM_OUT = """--- Permutation Feature Importance untuk Model F ---
 
@@ -148,7 +148,7 @@ def test_permutation_importance_prefers_the_html_table_in_the_notebook_output():
 
 
 # ---- diagnostik ambang per horizon (sel M5-2): akurasi bergantung pada aturan ambang, AUC tidak ----
-from scripts.export_research import parse_threshold_rules   # noqa: E402
+from scripts.export_research import parse_threshold_rules  # noqa: E402
 
 RULES = pd.DataFrame(
     {"1": [49.423, 0.473, 0.496, 7.39, 51.039, 0.477, 37.875, 48.268, 0.485, 21.709, 49.654],

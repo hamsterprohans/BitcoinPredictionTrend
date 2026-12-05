@@ -6,7 +6,6 @@ Notebook tidak diubah. Tabel yang tidak ditemukan dilaporkan, bukan diisi tebaka
 import base64
 import json
 import re
-import shutil
 import sys
 from html.parser import HTMLParser
 from pathlib import Path

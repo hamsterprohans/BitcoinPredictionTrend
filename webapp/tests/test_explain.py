@@ -2,8 +2,20 @@ import numpy as np
 import pytest
 from sklearn.preprocessing import RobustScaler
 
-from app.explain import (FEATURE_LABELS, build_facts, contributions_batch, date_id, facts_text, feature_rows,
-                         level_cuts, level_of, rank_contributions, reliability_table, replacement_vector, wilson)
+from app.explain import (
+    FEATURE_LABELS,
+    build_facts,
+    contributions_batch,
+    date_id,
+    facts_text,
+    feature_rows,
+    level_cuts,
+    level_of,
+    rank_contributions,
+    reliability_table,
+    replacement_vector,
+    wilson,
+)
 from app.inference import FEATURE_ORDER
 
 

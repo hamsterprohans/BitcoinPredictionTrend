@@ -45,7 +45,6 @@ def test_anon_still_only_inserts():
 
 
 # ---- penguatan terhadap penyalahgunaan kunci publik: bentuk data dibatasi dan laju kiriman dibatasi ----
-import re   # noqa: E402
 
 
 

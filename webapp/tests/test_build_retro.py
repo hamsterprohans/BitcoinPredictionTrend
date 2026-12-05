@@ -2,9 +2,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from scripts.build_retro import (ParityError, assemble_table, check_parity, metrics, predict_split, scaled_matrix,
-                                 split_table)
-from tests.factories import FakeRetroModel, SENT3_COLS, fit_scaler, synthetic_retro_inputs
+from scripts.build_retro import ParityError, assemble_table, check_parity, metrics, predict_split, scaled_matrix, split_table
+from tests.factories import SENT3_COLS, FakeRetroModel, fit_scaler, synthetic_retro_inputs
 
 IN = synthetic_retro_inputs()
 NEWS_DAYS = set(pd.to_datetime(IN["news"]["date"]).dt.normalize())
@@ -25,7 +24,8 @@ def test_label_alignment_and_last_row_dropped():
 def test_news_sentiment_mean_ffill_two_days_then_zero():
     t = table().set_index("date")
     d = IN["dates"]
-    mean = lambda i: IN["sent3"].iloc[i][SENT3_COLS].mean()
+    def mean(i):
+        return IN["sent3"].iloc[i][SENT3_COLS].mean()
     assert t.loc[d[149], "news_sentiment"] == pytest.approx(mean(149))
     assert t.loc[d[150], "news_sentiment"] == pytest.approx(mean(149))      # ffill hari ke-1
     assert t.loc[d[151], "news_sentiment"] == pytest.approx(mean(149))      # ffill hari ke-2

@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import pytest
 from fastapi.testclient import TestClient
@@ -6,7 +6,7 @@ from fastapi.testclient import TestClient
 from app.main import create_app
 from tests.factories import seed_live_dir
 
-NOW = datetime(2026, 10, 15, 3, 0, tzinfo=timezone.utc)
+NOW = datetime(2026, 10, 15, 3, 0, tzinfo=UTC)
 
 
 @pytest.fixture

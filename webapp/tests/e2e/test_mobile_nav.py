@@ -94,7 +94,6 @@ def test_desktop_keeps_tools_inline_in_the_header_bar(page, server):
 
 def test_hamburger_is_gold_and_follows_the_theme(page, context, server):
     context.add_init_script("window.__x = 1;")
-    ctx = page.context
     page.set_viewport_size({"width": 390, "height": 800})
     page.goto(server + "/")
     probe = """(token) => { const d = document.createElement('div'); d.style.background = `var(${token})`; document.body.append(d);

@@ -1,6 +1,5 @@
-from datetime import date, datetime, timezone
+from datetime import UTC, date, datetime
 
-import numpy as np
 import pandas as pd
 import pytest
 
@@ -9,7 +8,7 @@ from app.sentiment import SentimentError
 from app.store import atomic_write_json, load_sentiment_log, read_json
 from tests.factories import FakePredictor, synthetic_prices
 
-NOW = datetime(2026, 10, 15, 1, 0, tzinfo=timezone.utc)
+NOW = datetime(2026, 10, 15, 1, 0, tzinfo=UTC)
 
 
 def make_deps(tmp_path, *, seed_end=date(2026, 10, 12), api_days=(13, 14, 15),
@@ -203,9 +202,9 @@ def test_headline_source_prefers_cryptocompare_when_key_present():
 
 
 # ---- backfill: hitung susulan hari yang terlewat dari data yang sudah tersimpan (tanpa API baru) ----
-from app.jobs import run_backfill   # noqa: E402
+from app.jobs import run_backfill  # noqa: E402
 
-LATER = datetime(2026, 10, 16, 1, 0, tzinfo=timezone.utc)
+LATER = datetime(2026, 10, 16, 1, 0, tzinfo=UTC)
 
 
 def seeded_after_gap(tmp_path):
@@ -301,8 +300,8 @@ def test_news_log_without_urls_stays_backward_compatible(tmp_path):
 
 
 # ---- melengkapi URL berita yang tersimpan tanpa tautan (satu panggilan sumber, hanya mengisi yang kosong) ----
-from app.jobs import fill_missing_urls   # noqa: E402
-from app.sources import Judul, SourceError   # noqa: E402
+from app.jobs import fill_missing_urls  # noqa: E402
+from app.sources import Judul, SourceError  # noqa: E402
 
 
 def seeded_news(tmp_path, with_urls=False):

@@ -1,9 +1,9 @@
-from datetime import date, datetime, timedelta, timezone
+from datetime import UTC, date, datetime, timedelta
 
 import numpy as np
 import pandas as pd
 
-from app.features import compute_features, chart_frame
+from app.features import chart_frame, compute_features
 from app.store import atomic_write_json, frame_to_columns
 
 
@@ -54,7 +54,7 @@ def seed_live_dir(live_dir, content_dir, as_of=date(2026, 10, 14), demo=False, e
     atomic_write_json(live_dir / "latest.json", {
         **({"demo": True} if demo else {}),
         **({"explain": _explain_block()} if explain else {}),
-        "as_of": as_of.isoformat(), "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "as_of": as_of.isoformat(), "generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "close": round(float(prices.close.iloc[-1]), 2), "change_pct": -1.33,
         "inputs": {"news_sentiment": 1.67, "news_sentiment_raw": 2.0, "headline_count": 5, "fear_greed_index": 63.0},
         "horizons": {
@@ -147,8 +147,9 @@ class FakeRetroModel:
 
 def fit_scaler(inputs):
     from sklearn.preprocessing import RobustScaler
-    from scripts.build_retro import assemble_table, split_table
+
     from app.features import TECH_FEATURES
+    from scripts.build_retro import assemble_table, split_table
     table = assemble_table(inputs["prices"], inputs["sent3"], set(pd.to_datetime(inputs["news"]["date"]).dt.normalize()),
                            inputs["fg"])
     train, _, _ = split_table(table, inputs["start"], inputs["end"])
@@ -158,6 +159,7 @@ def fit_scaler(inputs):
 def seed_retro(content_dir):
     """Tulis content/retro/ dengan skema nyata (dari build_outputs + model tiruan) untuk tes API dan e2e."""
     from pathlib import Path
+
     from app.explain import build_facts, template_narrative
     from scripts.build_retro import build_outputs, write_outputs
     inp = synthetic_retro_inputs()

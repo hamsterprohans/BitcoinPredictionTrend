@@ -75,7 +75,7 @@ def test_real_artifacts_load_and_predict():
     if not all(p.exists() for p in needed):
         pytest.skip("artefak dari notebook (10) belum ada di " + str(path))
     pred = Predictor.from_artifacts(path)
-    frame = pickle.load(open(path / "preprocessed.pkl", "rb"))["test_df"].tail(40)
+    frame = pickle.load(open(path / "preprocessed.pkl", "rb"))["test_df"].tail(40)  # noqa: S301 - berkas lokal milik proyek
     frame = frame.assign(news_sentiment=frame.get("news_sentiment", 0.0))
     out = pred.predict(frame)
     assert 0.0 <= out[1]["prob"] <= 1.0

@@ -31,7 +31,7 @@ def test_methodology_page(page, server):
 
 
 # ---- Backtesting: strategi model (long-only) vs buy and hold ----
-from tests.factories import backtest_fixture   # noqa: E402
+from tests.factories import backtest_fixture  # noqa: E402
 
 
 def bt_page(page, make_server, kind="always_long"):

@@ -1,4 +1,5 @@
 import struct
+
 from app import config
 
 S = config.STATIC_DIR
