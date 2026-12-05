@@ -50,8 +50,8 @@ jobs:
           npx vitest run --coverage
 
       - name: Pemindaian SonarQube/SonarCloud
-        # Hanya jalan bila rahasia SONAR_TOKEN sudah dibuat di Settings > Secrets (PR dari fork tidak menerimanya).
-        if: ${{ env.SONAR_TOKEN != '' }}
+        # Nonaktif sampai variabel repositori SONAR_ENABLED diisi 'true' (dan rahasia SONAR_TOKEN valid). PR dari fork tidak menerima rahasia.
+        if: ${{ vars.SONAR_ENABLED == 'true' && env.SONAR_TOKEN != '' }}
         run: |
           npx --yes @sonar/scan \
             -Dsonar.host.url="${SONAR_HOST_URL:-https://sonarcloud.io}" \
