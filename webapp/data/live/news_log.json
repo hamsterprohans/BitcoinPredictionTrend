@@ -1468,5 +1468,28 @@
    "https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-05": {
+  "titles": [
+   "BIP-361 Drafters: Over 34% of Bitcoin (BTC) Has Exposed Public Keys",
+   "Hours Before Bitcoin (BTC) Fell to $43,000, Robert Kiyosaki Declared the Crash Underway",
+   "Bitcoin Miners Face Their Bleakest Revenue Era in History",
+   "Bitcoin’s 2027 outlook — Here’s why institutions will be key to BTC’s long-term goals",
+   "Bitcoin trims losses to trade 5% lower after quantum computing fears spark selloff"
+  ],
+  "scores": {
+   "pemahaman": -6,
+   "detail": -4,
+   "bullbear": -4,
+   "mean": -4.666666666666667
+  },
+  "urls": [
+   "https://en.coinotag.com/bip-361-drafters-over-34-percent-of-bitcoin-exposed-public-keys",
+   "https://en.coinotag.com/hours-before-bitcoin-btc-fell-to-43-000-robert",
+   "https://news.bitcoin.com/mining/bitcoin-miners-face-their-bleakest-revenue-era-in-history/",
+   "https://ambcrypto.com/bitcoins-2027-outlook-heres-why-institutions-will-be-key-to-btcs-long-term-goals/",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655"
+  ],
+  "source": "cryptocompare"
  }
 }
