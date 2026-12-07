@@ -1491,5 +1491,28 @@
    "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-06": {
+  "titles": [
+   "Kobeissi Says Bitcoin Isn’t Dead After the Quantum Sell-Off, but Won’t Call a Bottom",
+   "Twenty One Capital Becomes Second-Largest Listed Bitcoin (BTC) Holder at 44,035",
+   "John Deaton Flags Bitcoin (BTC) ETF Damages Claims Over December 2-3 FUD",
+   "Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million",
+   "Michael Saylor Backs No Freeze of Bitcoin (BTC) Coins in Sunday Post"
+  ],
+  "scores": {
+   "pemahaman": -2,
+   "detail": 2,
+   "bullbear": 2,
+   "mean": 0.6666666666666666
+  },
+  "urls": [
+   "https://cryptopotato.com/kobeissi-says-bitcoin-isnt-dead-after-the-quantum-sell-off-but-wont-call-a-bottom/",
+   "https://en.coinotag.com/twenty-one-capital-second-largest-listed-bitcoin-holder-44035",
+   "https://en.coinotag.com/john-deaton-bitcoin-btc-etf-damages-claims-december-2-3",
+   "https://news.bitcoin.com/featured/satoshi-era-bitcoin-whale-moves-14050-btc-worth-nearly-648-million/",
+   "https://en.coinotag.com/saylor-backs-no-freeze-bitcoin-btc-coins-sunday-post"
+  ],
+  "source": "cryptocompare"
  }
 }
