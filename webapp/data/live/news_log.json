@@ -1514,5 +1514,28 @@
    "https://en.coinotag.com/saylor-backs-no-freeze-bitcoin-btc-coins-sunday-post"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-07": {
+  "titles": [
+   "Galaxy Research Says Bitcoin (BTC) 66% Drawdown Is Mildest on Record",
+   "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World",
+   "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test",
+   "Bitcoin treasury firms split on strategy amid market downturn"
+  ],
+  "scores": {
+   "pemahaman": -2,
+   "detail": -1,
+   "bullbear": 2,
+   "mean": -0.3333333333333333
+  },
+  "urls": [
+   "https://en.coinotag.com/galaxy-bitcoin-btc-66-drawdown-mildest-on-record",
+   "https://news.bitcoin.com/opinion-and-analysis/stupidest-bitcoin-sell-off-dire-warning-whole-world/",
+   "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+   "https://cryptonews.com/news/espresso-pqsb-quantum-safe-bitcoin-test/",
+   "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  ],
+  "source": "cryptocompare"
  }
 }
