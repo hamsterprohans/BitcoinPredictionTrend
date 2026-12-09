@@ -1537,5 +1537,28 @@
    "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-08": {
+  "titles": [
+   "Bitcoin (BTC) Long Squeeze Sets All-Time Record on Slide to the Low $40,000s",
+   "Michael Burry Calls Bitcoin Rat Poison Amid Quantum Attack Threats",
+   "Peter Schiff Says Bitcoin Is Still Overpriced at $47K",
+   "Ionic Digital Sells All 2,991 Bitcoin for $175M to Fund AI Data Centers",
+   "GameStop empties Bitcoin holdings less than 18 months after first buy"
+  ],
+  "scores": {
+   "pemahaman": -7,
+   "detail": -5,
+   "bullbear": -6,
+   "mean": -6.0
+  },
+  "urls": [
+   "https://en.coinotag.com/bitcoin-long-squeeze-record-liquidations-realized-cap",
+   "https://coinpedia.org/news/michael-burry-calls-bitcoin-a-rat-poison-amid-quantum-attack-threats/",
+   "https://cryptopotato.com/peter-schiff-says-bitcoin-is-still-overpriced-at-47k/",
+   "https://news.bitcoin.com/finance/ionic-digital-sells-all-2991-bitcoin-175m-fund-ai-data-centers/",
+   "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  ],
+  "source": "cryptocompare"
  }
 }

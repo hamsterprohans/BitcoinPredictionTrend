@@ -1,219 +1,219 @@
 {
- "as_of": "2026-12-07",
- "generated_at": "2026-12-08T00:31:38+00:00",
- "close": 47682.12,
- "change_pct": 2.91,
+ "as_of": "2026-12-08",
+ "generated_at": "2026-12-09T00:31:42+00:00",
+ "close": 47362.33,
+ "change_pct": -0.67,
  "inputs": {
-  "news_sentiment": -0.333,
-  "news_sentiment_raw": -0.333,
-  "headline_count": 47,
-  "fear_greed_index": 6.0
+  "news_sentiment": -6.0,
+  "news_sentiment_raw": -6.0,
+  "headline_count": 40,
+  "fear_greed_index": 7.0
  },
  "horizons": {
   "1": {
-   "prob": 0.6261224746704102,
+   "prob": 0.6274059414863586,
    "threshold": 0.4768124222755432,
    "direction": "NAIK",
-   "target_date": "2026-12-08"
+   "target_date": "2026-12-09"
   },
   "3": {
-   "prob": 0.5317635536193848,
+   "prob": 0.5316500663757324,
    "threshold": 0.5177493095397949,
    "direction": "NAIK",
-   "target_date": "2026-12-10"
+   "target_date": "2026-12-11"
   },
   "5": {
-   "prob": 0.5040104786554972,
+   "prob": 0.5019128123919169,
    "threshold": 0.47828808426856995,
    "direction": "NAIK",
-   "target_date": "2026-12-12"
+   "target_date": "2026-12-13"
   },
   "7": {
-   "prob": 0.49106428027153015,
+   "prob": 0.49502213795979816,
    "threshold": 0.47223278880119324,
    "direction": "NAIK",
-   "target_date": "2026-12-14"
+   "target_date": "2026-12-15"
   },
   "15": {
-   "prob": 0.45681942502657574,
+   "prob": 0.46110986669858295,
    "threshold": 0.45957493782043457,
-   "direction": "TURUN",
-   "target_date": "2026-12-22"
+   "direction": "NAIK",
+   "target_date": "2026-12-23"
   },
   "20": {
-   "prob": 0.4936817189057668,
+   "prob": 0.49951011935869855,
    "threshold": 0.4715519845485687,
    "direction": "NAIK",
-   "target_date": "2026-12-27"
+   "target_date": "2026-12-28"
   },
   "25": {
-   "prob": 0.48365548253059387,
+   "prob": 0.4841875433921814,
    "threshold": 0.4579542577266693,
    "direction": "NAIK",
-   "target_date": "2027-01-01"
+   "target_date": "2027-01-02"
   },
   "30": {
-   "prob": 0.48569129904111225,
+   "prob": 0.48593128720919293,
    "threshold": 0.4812179505825043,
    "direction": "NAIK",
-   "target_date": "2027-01-06"
+   "target_date": "2027-01-07"
   },
   "35": {
-   "prob": 0.473161647717158,
+   "prob": 0.47485150893529254,
    "threshold": 0.42857804894447327,
    "direction": "NAIK",
-   "target_date": "2027-01-11"
+   "target_date": "2027-01-12"
   }
  },
  "explain": {
   "headlines": [
    {
-    "title": "Galaxy Research Says Bitcoin (BTC) 66% Drawdown Is Mildest on Record",
-    "url": "https://en.coinotag.com/galaxy-bitcoin-btc-66-drawdown-mildest-on-record",
-    "tone": "bullish"
-   },
-   {
-    "title": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World",
-    "url": "https://news.bitcoin.com/opinion-and-analysis/stupidest-bitcoin-sell-off-dire-warning-whole-world/",
+    "title": "Bitcoin (BTC) Long Squeeze Sets All-Time Record on Slide to the Low $40,000s",
+    "url": "https://en.coinotag.com/bitcoin-long-squeeze-record-liquidations-realized-cap",
     "tone": "bearish"
    },
    {
-    "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-    "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-    "tone": "netral"
+    "title": "Michael Burry Calls Bitcoin Rat Poison Amid Quantum Attack Threats",
+    "url": "https://coinpedia.org/news/michael-burry-calls-bitcoin-a-rat-poison-amid-quantum-attack-threats/",
+    "tone": "bearish"
    },
    {
-    "title": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test",
-    "url": "https://cryptonews.com/news/espresso-pqsb-quantum-safe-bitcoin-test/",
-    "tone": "netral"
+    "title": "Peter Schiff Says Bitcoin Is Still Overpriced at $47K",
+    "url": "https://cryptopotato.com/peter-schiff-says-bitcoin-is-still-overpriced-at-47k/",
+    "tone": "bearish"
    },
    {
-    "title": "Bitcoin treasury firms split on strategy amid market downturn",
-    "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Ionic Digital Sells All 2,991 Bitcoin for $175M to Fund AI Data Centers",
+    "url": "https://news.bitcoin.com/finance/ionic-digital-sells-all-2991-bitcoin-175m-fund-ai-data-centers/",
+    "tone": "bearish"
+   },
+   {
+    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+    "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "tone": "bearish"
    }
   ],
   "news_view": {
-   "role": "Sentimen berita berpengaruh +1,5 poin persentase pada skor model, mendorongnya ke arah naik (urutan ke-4 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
+   "role": "Sentimen berita berpengaruh +1,6 poin persentase pada skor model, mendorongnya ke arah naik (urutan ke-4 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
    "summary": {
-    "text": "Sejumlah perusahaan yang mengelola treasury Bitcoin memiliki strategi berbeda-beda menghadapi kondisi pasar yang sedang menurun, sementara ada penilaian bahwa penjualan Bitcoin yang terjadi dianggap sangat tidak masuk akal dan menjadi sinyal peringatan bagi dunia.",
+    "text": "Sejumlah investor dengan kontrak berjangka panjang mengalami likuidasi dalam jumlah rekor ketika harga Bitcoin turun ke kisaran rendah puluhan ribu dolar, sementara sejumlah tokoh terkemuka menyuarakan kekhawatiran tentang valuasi Bitcoin yang dinilai terlalu tinggi dan risiko serangan kuantum, diikuti beberapa perusahaan yang mengurangi atau melepas kepemilikan Bitcoin mereka untuk dialokasikan ke proyek lain.",
     "source": "llm"
    },
    "digest": {
-    "text": "Berita Bitcoin hari ini melaporkan sejumlah peristiwa di berbagai aspek pasar, mulai dari analisis penurunan harga yang dinyatakan sebagai yang paling ringan dalam catatan sejarah, hingga pergerakan dana Bitcoin dalam jumlah besar oleh tokoh senior di komunitas yang sebelumnya tidak aktif. Selain itu, terungkap penjelasan mengenai transaksi Bitcoin bernilai kecil yang misterius, sementara perusahaan-perusahaan yang mengelola treasury Bitcoin menunjukkan strategi yang beragam menghadapi kondisi pasar saat ini. Nada pemberitaan hari ini bersifat campuran, menggabungkan perspektif yang lebih optimis dengan peringatan serius tentang situasi pasar yang sedang berlangsung.",
-    "source": "llm"
+    "text": null,
+    "source": "unavailable"
    }
   },
   "sentiment": {
    "has_news": true,
    "scores": {
-    "pemahaman": -2,
-    "detail": -1,
-    "bullbear": 2,
-    "mean": -0.3333333333333333
+    "pemahaman": -7,
+    "detail": -5,
+    "bullbear": -6,
+    "mean": -6.0
    },
-   "used": -0.3333333333333333
+   "used": -6.0
   },
   "contributions": [
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "delta_pp": 11.888
+    "delta_pp": 10.317
    },
    {
     "feature": "MACD",
     "label": "MACD",
-    "delta_pp": 8.496
+    "delta_pp": 7.935
    },
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "delta_pp": 4.329
+    "delta_pp": 2.638
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "delta_pp": 1.531
-   },
-   {
-    "feature": "RSI14",
-    "label": "RSI 14 hari",
-    "delta_pp": -1.241
-   },
-   {
-    "feature": "Vol_7",
-    "label": "Volatilitas 7 hari",
-    "delta_pp": -1.181
-   },
-   {
-    "feature": "MA7",
-    "label": "Rata-rata harga 7 hari",
-    "delta_pp": 1.104
-   },
-   {
-    "feature": "BB_width",
-    "label": "Lebar Bollinger",
-    "delta_pp": -1.006
-   },
-   {
-    "feature": "Vol_30",
-    "label": "Volatilitas 30 hari",
-    "delta_pp": -0.923
-   },
-   {
-    "feature": "MA30",
-    "label": "Rata-rata harga 30 hari",
-    "delta_pp": -0.118
-   },
-   {
-    "feature": "daily_return",
-    "label": "Return harian",
-    "delta_pp": 0.109
+    "delta_pp": 1.614
    },
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "delta_pp": -0.076
+    "delta_pp": -1.597
+   },
+   {
+    "feature": "Vol_7",
+    "label": "Volatilitas 7 hari",
+    "delta_pp": -1.455
+   },
+   {
+    "feature": "MA7",
+    "label": "Rata-rata harga 7 hari",
+    "delta_pp": 1.111
+   },
+   {
+    "feature": "MA30",
+    "label": "Rata-rata harga 30 hari",
+    "delta_pp": -1.1
+   },
+   {
+    "feature": "BB_width",
+    "label": "Lebar Bollinger",
+    "delta_pp": -0.973
+   },
+   {
+    "feature": "RSI14",
+    "label": "RSI 14 hari",
+    "delta_pp": -0.69
+   },
+   {
+    "feature": "Vol_30",
+    "label": "Volatilitas 30 hari",
+    "delta_pp": -0.576
+   },
+   {
+    "feature": "daily_return",
+    "label": "Return harian",
+    "delta_pp": 0.43
    },
    {
     "feature": "fear_greed_index_scaled",
     "label": "Fear & Greed Index",
-    "delta_pp": -0.069
+    "delta_pp": -0.086
    }
   ],
   "features": [
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "value": 0.029082840031637636,
-    "value_text": "+2,91%",
-    "percentile": 84,
-    "category": "tinggi",
+    "value": -0.006706788145685816,
+    "value_text": "-0,67%",
+    "percentile": 34,
+    "category": "sedang",
     "outside_train_range": false
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "value": 50502.14782184562,
-    "value_text": "US$50.502",
-    "percentile": 94,
+    "value": 48754.38905126451,
+    "value_text": "US$48.754",
+    "percentile": 92,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "value": 61144.2068122479,
-    "value_text": "US$61.144",
-    "percentile": 100,
+    "value": 60224.027174349016,
+    "value_text": "US$60.224",
+    "percentile": 98,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "value": 74462.73298714851,
-    "value_text": "US$74.463",
+    "value": 74120.00901664667,
+    "value_text": "US$74.120",
     "percentile": 100,
     "category": "tinggi",
     "outside_train_range": true
@@ -221,8 +221,8 @@
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "value": 0.07797047377486803,
-    "value_text": "7,80%",
+    "value": 0.07758751903449856,
+    "value_text": "7,76%",
     "percentile": 98,
     "category": "tinggi",
     "outside_train_range": false
@@ -230,7 +230,7 @@
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "value": 0.04120671570007235,
+    "value": 0.04122330563795449,
     "value_text": "4,12%",
     "percentile": 76,
     "category": "tinggi",
@@ -239,8 +239,8 @@
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "value": 26.31310204868427,
-    "value_text": "26,3",
+    "value": 25.967711715681332,
+    "value_text": "26,0",
     "percentile": 2,
     "category": "rendah",
     "outside_train_range": false
@@ -248,8 +248,8 @@
    {
     "feature": "MACD",
     "label": "MACD",
-    "value": -5972.689657075833,
-    "value_text": "US$-5.972,7",
+    "value": -5960.221387500358,
+    "value_text": "US$-5.960,2",
     "percentile": 0,
     "category": "rendah",
     "outside_train_range": true
@@ -257,8 +257,8 @@
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "value": -5045.982552848529,
-    "value_text": "US$-5.046,0",
+    "value": -5228.8303197788955,
+    "value_text": "US$-5.228,8",
     "percentile": 0,
     "category": "rendah",
     "outside_train_range": true
@@ -266,8 +266,8 @@
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "value": -926.7071042273037,
-    "value_text": "US$-926,7",
+    "value": -731.3910677214626,
+    "value_text": "US$-731,4",
     "percentile": 2,
     "category": "rendah",
     "outside_train_range": false
@@ -275,26 +275,26 @@
    {
     "feature": "BB_width",
     "label": "Lebar Bollinger",
-    "value": 0.4360291398613479,
-    "value_text": "43,6%",
-    "percentile": 90,
+    "value": 0.4550737065999632,
+    "value_text": "45,5%",
+    "percentile": 92,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "value": -0.3333333333333333,
-    "value_text": "-0,33",
-    "percentile": 22,
+    "value": -6.0,
+    "value_text": "-6,00",
+    "percentile": 1,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "fear_greed_index_scaled",
     "label": "Fear & Greed Index",
-    "value": 0.06,
-    "value_text": "6 dari 100",
+    "value": 0.07,
+    "value_text": "7 dari 100",
     "percentile": 0,
     "category": "rendah",
     "outside_train_range": false
@@ -302,8 +302,8 @@
   ],
   "level": "tinggi",
   "narrative": {
-   "text": "Model prediksi untuk 8 Desember 2026 menunjukkan skor 0,6261, melampaui ambang 0,4768, dengan prediksi arah NAIK. Sinyal MACD memberikan pengaruh +11,9 poin persentase sebagai faktor terdominasi, diikuti MACD dengan pengaruh +8,5 poin persentase dan rata-rata harga 90 hari dengan pengaruh +4,3 poin persentase. Namun, AUC uji historis 0,4871 menunjukkan kemampuan diskriminasi terbatas. Model belum terbukti lebih baik dari tebakan acak. Hasil ini bersifat tidak pasti dan dapat keliru. Ini bukan saran investasi.",
-   "source": "llm",
+   "text": "Pada 8 Desember 2026, Model F memberi probabilitas naik 0,6274 terhadap ambang keputusan 0,4768, sehingga prediksinya naik untuk 9 Desember 2026. Tingkat keyakinannya tinggi. Fitur yang paling memengaruhi skor adalah Sinyal MACD (+10,3 poin persentase), MACD (+7,9 poin persentase), dan Rata-rata harga 90 hari (+2,6 poin persentase). Model belum terbukti lebih baik dari tebakan acak pada data uji, sehingga hasil ini tidak pasti dan bisa keliru. Ini bukan saran investasi.",
+   "source": "template",
    "attempts": 3,
    "temperature": null
   },
