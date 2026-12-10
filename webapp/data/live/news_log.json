@@ -1560,5 +1560,28 @@
    "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-09": {
+  "titles": [
+   "Early Bitcoin Miner Just Moved 19,300 BTC: Here’s the Good News",
+   "Bitcoin (BTC) Search Interest Hits 100 on Google Trends, Matching 2017 Record",
+   "Bitcoin Is Not Broken and Manufactured Panic Belongs in the Trash",
+   "Bitcoin (BTC) Holders Sit on Record $177 Billion Unrealized Loss",
+   "Volatility Shares' 3x Bitcoin (BTC) Funds Launch Thursday Without a Separate Risk Review"
+  ],
+  "scores": {
+   "pemahaman": 3,
+   "detail": 2,
+   "bullbear": 4,
+   "mean": 3.0
+  },
+  "urls": [
+   "https://cryptopotato.com/early-bitcoin-miner-just-moved-19300-btc-heres-the-good-news/",
+   "https://en.coinotag.com/bitcoin-btc-google-trends-100-matches-2017-record",
+   "https://news.bitcoin.com/opinion-and-analysis/bitcoin-not-broken-manufactured-panic-belongs-trash/",
+   "https://en.coinotag.com/bitcoin-btc-holders-record-177-billion-unrealized-loss",
+   "https://en.coinotag.com/volatility-shares-3x-bitcoin-btc-funds-launch-thursday-risk-review"
+  ],
+  "source": "cryptocompare"
  }
 }
