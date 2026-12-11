@@ -1583,5 +1583,28 @@
    "https://en.coinotag.com/volatility-shares-3x-bitcoin-btc-funds-launch-thursday-risk-review"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-10": {
+  "titles": [
+   "After $1B Awakening, Bitcoin’s Forgotten Treasures Move Another $72M",
+   "Bitcoin (BTC) Slides 7% to Near $47K on Forced Long Liquidations",
+   "Strategy and Strive Call Bitcoin (BTC) Quantum Sell-Off Overdone After 30% Drop",
+   "Bitcoin (BTC) Longs Take 72% of $13.77B in Quarterly Liquidations",
+   "Bitcoin Long Liquidations Near $10 Billion as Crypto Market Crash Deepens"
+  ],
+  "scores": {
+   "pemahaman": -7,
+   "detail": -4,
+   "bullbear": -6,
+   "mean": -5.666666666666667
+  },
+  "urls": [
+   "https://news.bitcoin.com/featured/after-1b-awakening-bitcoins-forgotten-treasures-move-another-72m/",
+   "https://en.coinotag.com/bitcoin-btc-slides-7-long-liquidations",
+   "https://en.coinotag.com/strategy-strive-bitcoin-btc-quantum-selloff-overdone",
+   "https://en.coinotag.com/bitcoin-btc-longs-72-of-13-77b-q4-liquidations",
+   "https://coinpaper.com/40221/bitcoin-long-liquidations-near-10-billion-as-crypto-market-crash-deepens"
+  ],
+  "source": "cryptocompare"
  }
 }
