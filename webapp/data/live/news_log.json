@@ -1606,5 +1606,28 @@
    "https://coinpaper.com/40221/bitcoin-long-liquidations-near-10-billion-as-crypto-market-crash-deepens"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-11": {
+  "titles": [
+   "The Patoshi Pattern Decoded: Investigating Satoshi Nakamoto’s Bitcoin Fortune",
+   "Bitcoin (BTC) Slid From $51,000 to Briefly Below $47,000 in Thursday's Session",
+   "Bitcoin (BTC) Miners Earn 63% Less Per Hash Than at 2022 Low",
+   "Bitcoin (BTC) Ends Fed-Hike Week One Close From a Record 10th Red Candle",
+   "Binance's Bitcoin Reserve Ratio Falls Close to 100%: What Does It Mean?"
+  ],
+  "scores": {
+   "pemahaman": -4,
+   "detail": -2,
+   "bullbear": -3,
+   "mean": -3.0
+  },
+  "urls": [
+   "https://news.bitcoin.com/featured/patoshi-pattern-decoded-investigating-satoshi-nakamotos-bitcoin-fortune/",
+   "https://en.coinotag.com/bitcoin-btc-slid-from-51000-to-below-47000-thursday-session",
+   "https://en.coinotag.com/bitcoin-btc-hashprice-record-low-miner-sell-offs",
+   "https://en.coinotag.com/bitcoin-btc-ends-fed-hike-week-record-10th-red-candle",
+   "https://coinpaper.com/40287/binance-s-bitcoin-reserve-ratio-falls-close-to-100-what-does-it-mean"
+  ],
+  "source": "cryptocompare"
  }
 }
