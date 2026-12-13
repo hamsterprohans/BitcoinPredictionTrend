@@ -1629,5 +1629,28 @@
    "https://coinpaper.com/40287/binance-s-bitcoin-reserve-ratio-falls-close-to-100-what-does-it-mean"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-12": {
+  "titles": [
+   "NSA Quantum Migration Call Sent Bitcoin (BTC) Below $50,000",
+   "Trump Media Sends 300 Bitcoin (BTC) to Binance in Two Transfers",
+   "Stop panicking over OG Bitcoin wallets – Moving BTC doesn’t mean selling",
+   "Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival",
+   "Bitcoin Developer Issues Critical AI Warning: Urgent Changes Needed for Bitcoin"
+  ],
+  "scores": {
+   "pemahaman": -4,
+   "detail": -3,
+   "bullbear": -4,
+   "mean": -3.6666666666666665
+  },
+  "urls": [
+   "https://en.coinotag.com/nsa-quantum-call-bitcoin-btc-below-50000",
+   "https://en.coinotag.com/trump-media-sends-300-bitcoin-btc-binance",
+   "https://ambcrypto.com/stop-panicking-over-og-bitcoin-wallets-moving-btc-doesnt-mean-selling/",
+   "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
+   "https://en.bitcoinsistemi.com/bitcoin-developer-issues-critical-ai-warning-urgent-changes-needed-for-bitcoin/"
+  ],
+  "source": "cryptocompare"
  }
 }
