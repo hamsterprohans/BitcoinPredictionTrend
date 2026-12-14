@@ -1652,5 +1652,28 @@
    "https://en.bitcoinsistemi.com/bitcoin-developer-issues-critical-ai-warning-urgent-changes-needed-for-bitcoin/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-13": {
+  "titles": [
+   "Bitcoin (BTC) Downside Liquidation Pressure Runs 1.85x Above Upside",
+   "Bank of Japan Dec 17-18 Vote Puts Bitcoin (BTC) Yen Carry Trades at Risk",
+   "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+   "Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves",
+   "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means"
+  ],
+  "scores": {
+   "pemahaman": -6,
+   "detail": -4,
+   "bullbear": -5,
+   "mean": -5.0
+  },
+  "urls": [
+   "https://en.coinotag.com/bitcoin-downside-liquidations-1-85x-upside",
+   "https://en.coinotag.com/bank-of-japan-dec-17-18-vote-bitcoin-yen-carry-trades-at-risk",
+   "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "https://news.bitcoin.com/security/ledger-bug-fallout-deepens-as-bitcoin-thefts-mount-and-37m-in-kas-moves/",
+   "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/"
+  ],
+  "source": "cryptocompare"
  }
 }
