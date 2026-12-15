@@ -1675,5 +1675,28 @@
    "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-14": {
+  "titles": [
+   "Bitcoin (BTC) Long Liquidations Hit $280 Million in Tech Selloff",
+   "Bitcoin Falls Below $46,000: How Close Are We to the Bear Market Bottom?",
+   "Bitcoin drops over 4%, back below $46k as rates, security jitters persist",
+   "Bitcoin Traders Keep Paying Up for Downside Protection Ahead of $9.8B Christmas Expiry",
+   "Bitcoin Price Rises 2.5% to End 9-Week Losing Streak"
+  ],
+  "scores": {
+   "pemahaman": -4,
+   "detail": -2,
+   "bullbear": -4,
+   "mean": -3.3333333333333335
+  },
+  "urls": [
+   "https://en.coinotag.com/bitcoin-btc-long-liquidations-280m-tech-selloff",
+   "https://coinpaper.com/40405/bitcoin-falls-below-46-000-how-close-are-we-to-the-bear-market-bottom",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5084231",
+   "https://cryptopotato.com/bitcoin-traders-keep-paying-up-for-downside-protection-ahead-of-9-8b-christmas-expiry/",
+   "https://news.bitcoin.com/market-updates/bitcoin-price-rises-2-5-to-end-9-week-losing-streak/"
+  ],
+  "source": "cryptocompare"
  }
 }
