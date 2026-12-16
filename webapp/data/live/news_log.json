@@ -1698,5 +1698,28 @@
    "https://news.bitcoin.com/market-updates/bitcoin-price-rises-2-5-to-end-9-week-losing-streak/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-15": {
+  "titles": [
+   "Strategy halts STRC sales for buybacks as Bitcoin accumulation stalls",
+   "Bitcoin Wallet From 2011 Moves $45.8M as Quantum-Era Migration Continues",
+   "Galaxy: 23,100 Bitcoin (BTC) Dormant 15 Years Move in Record Month",
+   "Metaplanet Sends 1,575 Bitcoin (BTC) to Coinbase Prime, Sales Unconfirmed",
+   "Bitcoin pares a chunk of losses, but remains under pressure amid AI, rate jitters"
+  ],
+  "scores": {
+   "pemahaman": -3,
+   "detail": -2,
+   "bullbear": -2,
+   "mean": -2.3333333333333335
+  },
+  "urls": [
+   "https://www.cryptopolitan.com/strategy-halts-strc-sales-for-buybacks/",
+   "https://news.bitcoin.com/featured/bitcoin-wallet-2011-moves-45-8m-quantum-era-migration-continues/",
+   "https://en.coinotag.com/bitcoin-btc-dormant-15-years-23100-coins-record-month",
+   "https://en.coinotag.com/metaplanet-bitcoin-btc-coinbase-prime-sales-unconfirmed",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-sinks-to-455k-as-ai-rate-jitters-subdue-crypto-appetite-5086192"
+  ],
+  "source": "cryptocompare"
  }
 }
