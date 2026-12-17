@@ -1721,5 +1721,28 @@
    "https://www.investing.com/news/cryptocurrency-news/bitcoin-sinks-to-455k-as-ai-rate-jitters-subdue-crypto-appetite-5086192"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-16": {
+  "titles": [
+   "Why Bitcoin’s Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree",
+   "Bitcoin (BTC) Whipsaws in a $43,000–$44,000 Band With Fear at 6",
+   "Dump Bitcoin While You Still Can",
+   "60.7% of Bitcoin’s supply is now underwater – The highest in 11 years",
+   "Bitcoin (BTC) Whales Stack $250 Million Buy Wall Below $41,000"
+  ],
+  "scores": {
+   "pemahaman": -7,
+   "detail": -5,
+   "bullbear": -4,
+   "mean": -5.333333333333333
+  },
+  "urls": [
+   "https://news.bitcoin.com/featured/why-bitcoins-post-quantum-migration-could-wipe-out-billions-nodes-agree/",
+   "https://en.coinotag.com/bitcoin-btc-whipsaws-43000-44000-band-fear-index-6",
+   "https://seekingalpha.com/article/4978441-dump-bitcoin-while-you-still-can?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=article",
+   "https://ambcrypto.com/60-7-of-bitcoins-supply-is-now-underwater-the-highest-in-11-years/",
+   "https://en.coinotag.com/bitcoin-btc-whales-stack-250-million-buy-wall"
+  ],
+  "source": "cryptocompare"
  }
 }
