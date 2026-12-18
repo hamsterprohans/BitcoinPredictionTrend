@@ -1744,5 +1744,28 @@
    "https://en.coinotag.com/bitcoin-btc-whales-stack-250-million-buy-wall"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-17": {
+  "titles": [
+   "Bitcoin rises over 4%, set for best day in over a week as risk sentiment surges",
+   "There’s a $278M Bitcoin buy wall between $38K and $41K – The largest in 4 months",
+   "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+   "Bitcoin Mining in 2027: Is Solo Mining a Viable Alternative to Mining Pools?",
+   "Bitcoin Below $45,000: Are Forced Liquidations Driving the Selloff?"
+  ],
+  "scores": {
+   "pemahaman": 6,
+   "detail": 2,
+   "bullbear": 5,
+   "mean": 4.333333333333333
+  },
+  "urls": [
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
+   "https://ambcrypto.com/theres-a-278m-bitcoin-buy-wall-between-38k-and-41k-the-largest-in-4-months/",
+   "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+   "https://coinpaper.com/40666/bitcoin-mining-in-2027-is-solo-mining-a-viable-alternative-to-mining-pools",
+   "https://www.investing.com/analysis/bitcoin-below-45000-are-forced-liquidations-driving-the-selloff-200693608"
+  ],
+  "source": "cryptocompare"
  }
 }
