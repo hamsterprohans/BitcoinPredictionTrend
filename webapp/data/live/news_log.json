@@ -1767,5 +1767,28 @@
    "https://www.investing.com/analysis/bitcoin-below-45000-are-forced-liquidations-driving-the-selloff-200693608"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-18": {
+  "titles": [
+   "Block Agrees to $964 Million Penalty Over Bitcoin (BTC) AML Failures",
+   "Bitcoin (BTC) Unrealized Losses Top $400 Billion, Double the 2022 Bear Market Peak",
+   "Bitcoin reverses course to inch higher, but heads for tenth weekly decline in 11",
+   "US Opens 401(k) Retirement Plans to Crypto: How Much Money Could Flow Into Bitcoin?",
+   "Block Admits AML Violations in $964M DOJ Deal as Filings Flag Weak Bitcoin Monitoring"
+  ],
+  "scores": {
+   "pemahaman": -4,
+   "detail": -3,
+   "bullbear": -3,
+   "mean": -3.3333333333333335
+  },
+  "urls": [
+   "https://en.coinotag.com/block-964-million-bitcoin-aml-settlement",
+   "https://en.coinotag.com/bitcoin-btc-unrealized-losses-top-400-billion",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
+   "https://coinpaper.com/40761/us-opens-401-k-retirement-plans-to-crypto-how-much-money-could-flow-into-bitcoin",
+   "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/"
+  ],
+  "source": "cryptocompare"
  }
 }
