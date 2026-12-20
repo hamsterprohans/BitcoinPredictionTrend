@@ -1,201 +1,201 @@
 {
- "as_of": "2026-12-18",
- "generated_at": "2026-12-19T00:31:52+00:00",
- "close": 45730.25,
- "change_pct": 1.9,
+ "as_of": "2026-12-19",
+ "generated_at": "2026-12-20T00:31:53+00:00",
+ "close": 47070.07,
+ "change_pct": 2.93,
  "inputs": {
-  "news_sentiment": -3.333,
-  "news_sentiment_raw": -3.333,
-  "headline_count": 42,
-  "fear_greed_index": 10.0
+  "news_sentiment": -0.333,
+  "news_sentiment_raw": -0.333,
+  "headline_count": 41,
+  "fear_greed_index": 12.0
  },
  "horizons": {
   "1": {
-   "prob": 0.6497265696525574,
+   "prob": 0.6433387398719788,
    "threshold": 0.4768124222755432,
    "direction": "NAIK",
-   "target_date": "2026-12-19"
+   "target_date": "2026-12-20"
   },
   "3": {
-   "prob": 0.5247619946797689,
+   "prob": 0.5230754514535269,
    "threshold": 0.5177493095397949,
    "direction": "NAIK",
-   "target_date": "2026-12-21"
+   "target_date": "2026-12-22"
   },
   "5": {
-   "prob": 0.5136407613754272,
+   "prob": 0.5120485524336497,
    "threshold": 0.47828808426856995,
    "direction": "NAIK",
-   "target_date": "2026-12-23"
+   "target_date": "2026-12-24"
   },
   "7": {
-   "prob": 0.5052010317643484,
+   "prob": 0.5029019018014272,
    "threshold": 0.47223278880119324,
    "direction": "NAIK",
-   "target_date": "2026-12-25"
+   "target_date": "2026-12-26"
   },
   "15": {
-   "prob": 0.44868892431259155,
+   "prob": 0.4458552102247874,
    "threshold": 0.45957493782043457,
    "direction": "TURUN",
-   "target_date": "2027-01-02"
+   "target_date": "2027-01-03"
   },
   "20": {
-   "prob": 0.48280856013298035,
+   "prob": 0.48209062218666077,
    "threshold": 0.4715519845485687,
    "direction": "NAIK",
-   "target_date": "2027-01-07"
+   "target_date": "2027-01-08"
   },
   "25": {
-   "prob": 0.4978683690230052,
+   "prob": 0.5010748207569122,
    "threshold": 0.4579542577266693,
    "direction": "NAIK",
-   "target_date": "2027-01-12"
+   "target_date": "2027-01-13"
   },
   "30": {
-   "prob": 0.5075612962245941,
+   "prob": 0.5060476164023081,
    "threshold": 0.4812179505825043,
    "direction": "NAIK",
-   "target_date": "2027-01-17"
+   "target_date": "2027-01-18"
   },
   "35": {
-   "prob": 0.4906126360098521,
+   "prob": 0.49122461676597595,
    "threshold": 0.42857804894447327,
    "direction": "NAIK",
-   "target_date": "2027-01-22"
+   "target_date": "2027-01-23"
   }
  },
  "explain": {
   "headlines": [
    {
-    "title": "Block Agrees to $964 Million Penalty Over Bitcoin (BTC) AML Failures",
-    "url": "https://en.coinotag.com/block-964-million-bitcoin-aml-settlement",
-    "tone": "bearish"
-   },
-   {
-    "title": "Bitcoin (BTC) Unrealized Losses Top $400 Billion, Double the 2022 Bear Market Peak",
-    "url": "https://en.coinotag.com/bitcoin-btc-unrealized-losses-top-400-billion",
-    "tone": "bearish"
-   },
-   {
-    "title": "Bitcoin reverses course to inch higher, but heads for tenth weekly decline in 11",
-    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
-    "tone": "bearish"
-   },
-   {
-    "title": "US Opens 401(k) Retirement Plans to Crypto: How Much Money Could Flow Into Bitcoin?",
-    "url": "https://coinpaper.com/40761/us-opens-401-k-retirement-plans-to-crypto-how-much-money-could-flow-into-bitcoin",
+    "title": "Bitcoin climbs above $47,000 as dormant wallets stir, exchange curbs tighten",
+    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
     "tone": "bullish"
    },
    {
-    "title": "Block Admits AML Violations in $964M DOJ Deal as Filings Flag Weak Bitcoin Monitoring",
-    "url": "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/",
+    "title": "Bitcoin Fear and Greed Index Hits a 10-Year Low as Investors Capitulate",
+    "url": "https://coinpaper.com/40825/bitcoin-fear-and-greed-index-hits-a-10-year-low-as-investors-capitulate",
+    "tone": "bearish"
+   },
+   {
+    "title": "Bitcoin Options Market Reveals the Odds of a $100,000 Recovery in 2027",
+    "url": "https://coinpaper.com/40821/bitcoin-options-market-reveals-the-odds-of-a-100-000-recovery-in-2027",
+    "tone": "bullish"
+   },
+   {
+    "title": "Is Bitcoin a Good Investment in 2027 After the Market Crash?",
+    "url": "https://coinpaper.com/40817/is-bitcoin-a-good-investment-in-2027-after-the-market-crash",
+    "tone": "netral"
+   },
+   {
+    "title": "Bitcoin Mining Stocks Face New Electricity Cost Risks in Texas",
+    "url": "https://coinpaper.com/40815/bitcoin-mining-stocks-face-new-electricity-cost-risks-in-texas",
     "tone": "bearish"
    }
   ],
   "news_view": {
-   "role": "Sentimen berita berpengaruh +2,3 poin persentase pada skor model, mendorongnya ke arah naik; ia termasuk tiga fitur yang paling memengaruhi skor.",
+   "role": "Sentimen berita berpengaruh +1,8 poin persentase pada skor model, mendorongnya ke arah naik (urutan ke-4 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
    "summary": {
-    "text": "Sejumlah laporan menyoroti tantangan yang dihadapi ekosistem Bitcoin, mulai dari perusahaan pembayaran yang menghadapi penalti besar atas kegagalan pengawasan aset digital, hingga investor yang mengalami kerugian nilai investasi yang signifikan, sementara harga Bitcoin menunjukkan volatilitas dengan tren penurunan mingguan yang berlanjut.",
+    "text": "Indeks Ketakutan dan Keserakahan Bitcoin mencapai level terendah dalam sepuluh tahun sementara para investor mengalami kapitulasi, dan saham-saham perusahaan penambangan Bitcoin menghadapi risiko biaya listrik baru di Texas.",
     "source": "llm"
    },
    "digest": {
-    "text": "Hari ini pemberitaan tentang Bitcoin mencakup sejumlah peristiwa regulasi dan kondisi pasar. Perusahaan Block sepakat membayar denda sebesar $964 juta terkait kegagalan dalam pengawasan anti pencucian uang dan pemantauan Bitcoin yang lemah. Di sisi lain, Bitcoin mengalami kerugian yang belum terealisasi mencapai $400 miliar, sementara harga Bitcoin menunjukkan pergerakan naik meskipun menghadapi tren penurunan mingguan yang berlanjut, dan regulasi baru memungkinkan rencana pensiun 401(k) di Amerika Serikat untuk membuka akses terhadap aset kripto. Nada pemberitaannya adalah campuran, dengan berita regulasi yang bersifat negatif seimbang dengan perkembangan akses pasar yang lebih positif.",
+    "text": "Harga Bitcoin bergerak naik melampaui $47.000 sambil sejumlah dompet yang lama tidak aktif mulai bergerak dan pembatasan pertukaran semakin ketat, namun di sisi lain indeks Fear and Greed Bitcoin mencapai level terendah dalam 10 tahun yang menunjukkan kapitulasi investor. Pasar opsi Bitcoin menampilkan kemungkinan pemulihan menuju $100.000 pada tahun 2027, sementara sejumlah pihak mempertanyakan apakah Bitcoin merupakan investasi yang baik di tahun 2027 pasca kejatuhan pasar. Selain itu, saham perusahaan penambang Bitcoin menghadapi risiko biaya listrik baru di Texas. Nada pemberitaannya campuran, menggabungkan sinyal pergerakan harga dan aktivitas pasar yang positif dengan sentimen ketakutan investor dan tantangan operasional.",
     "source": "llm"
    }
   },
   "sentiment": {
    "has_news": true,
    "scores": {
-    "pemahaman": -4,
-    "detail": -3,
-    "bullbear": -3,
-    "mean": -3.3333333333333335
+    "pemahaman": -2,
+    "detail": -1,
+    "bullbear": 2,
+    "mean": -0.3333333333333333
    },
-   "used": -3.3333333333333335
+   "used": -0.3333333333333333
   },
   "contributions": [
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "delta_pp": 9.98
+    "delta_pp": 10.117
    },
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "delta_pp": 9.786
-   },
-   {
-    "feature": "news_sentiment",
-    "label": "Sentimen berita",
-    "delta_pp": 2.349
-   },
-   {
-    "feature": "BB_width",
-    "label": "Lebar Bollinger",
-    "delta_pp": -2.096
+    "delta_pp": 9.46
    },
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "delta_pp": -1.844
+    "delta_pp": -2.278
    },
    {
-    "feature": "MACD",
-    "label": "MACD",
-    "delta_pp": 1.599
+    "feature": "news_sentiment",
+    "label": "Sentimen berita",
+    "delta_pp": 1.783
    },
    {
-    "feature": "Vol_7",
-    "label": "Volatilitas 7 hari",
-    "delta_pp": 1.061
+    "feature": "BB_width",
+    "label": "Lebar Bollinger",
+    "delta_pp": -1.758
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "delta_pp": 1.043
+    "delta_pp": 1.132
    },
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "delta_pp": 1.007
+    "delta_pp": 0.995
+   },
+   {
+    "feature": "Vol_7",
+    "label": "Volatilitas 7 hari",
+    "delta_pp": 0.99
    },
    {
     "feature": "fear_greed_index_scaled",
     "label": "Fear & Greed Index",
-    "delta_pp": 0.937
+    "delta_pp": 0.982
    },
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "delta_pp": 0.5
+    "delta_pp": 0.563
    },
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "delta_pp": 0.406
+    "delta_pp": 0.54
    },
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "delta_pp": -0.384
+    "delta_pp": -0.535
+   },
+   {
+    "feature": "MACD",
+    "label": "MACD",
+    "delta_pp": 0.375
    }
   ],
   "features": [
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "value": 0.019006044241840714,
-    "value_text": "+1,90%",
-    "percentile": 78,
+    "value": 0.02929834100940143,
+    "value_text": "+2,93%",
+    "percentile": 86,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "value": 45678.683407102784,
-    "value_text": "US$45.679",
+    "value": 45607.6114859965,
+    "value_text": "US$45.608",
     "percentile": 88,
     "category": "tinggi",
     "outside_train_range": false
@@ -203,8 +203,8 @@
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "value": 52901.975726644465,
-    "value_text": "US$52.902",
+    "value": 52408.272914253066,
+    "value_text": "US$52.408",
     "percentile": 94,
     "category": "tinggi",
     "outside_train_range": false
@@ -212,8 +212,8 @@
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "value": 70649.24285367459,
-    "value_text": "US$70.649",
+    "value": 70270.07985706013,
+    "value_text": "US$70.270",
     "percentile": 100,
     "category": "tinggi",
     "outside_train_range": true
@@ -221,35 +221,35 @@
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "value": 0.024633285965489634,
-    "value_text": "2,46%",
-    "percentile": 40,
+    "value": 0.026970506092788685,
+    "value_text": "2,70%",
+    "percentile": 46,
     "category": "sedang",
     "outside_train_range": false
    },
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "value": 0.04406082087712553,
-    "value_text": "4,41%",
-    "percentile": 80,
+    "value": 0.04460542031820592,
+    "value_text": "4,46%",
+    "percentile": 82,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "value": 33.613353074536235,
-    "value_text": "33,6",
-    "percentile": 8,
+    "value": 38.03004358047922,
+    "value_text": "38,0",
+    "percentile": 16,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MACD",
     "label": "MACD",
-    "value": -4608.30573617942,
-    "value_text": "US$-4.608,3",
+    "value": -4257.474097276216,
+    "value_text": "US$-4.257,5",
     "percentile": 0,
     "category": "rendah",
     "outside_train_range": false
@@ -257,8 +257,8 @@
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "value": -5012.17219679536,
-    "value_text": "US$-5.012,2",
+    "value": -4861.232576891532,
+    "value_text": "US$-4.861,2",
     "percentile": 0,
     "category": "rendah",
     "outside_train_range": true
@@ -266,45 +266,45 @@
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "value": 403.86646061594,
-    "value_text": "US$+403,9",
-    "percentile": 92,
+    "value": 603.758479615316,
+    "value_text": "US$+603,8",
+    "percentile": 96,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "BB_width",
     "label": "Lebar Bollinger",
-    "value": 0.4629542493691023,
-    "value_text": "46,3%",
-    "percentile": 92,
+    "value": 0.4238678276515477,
+    "value_text": "42,4%",
+    "percentile": 88,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "value": -3.3333333333333335,
-    "value_text": "-3,33",
-    "percentile": 7,
+    "value": -0.3333333333333333,
+    "value_text": "-0,33",
+    "percentile": 22,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "fear_greed_index_scaled",
     "label": "Fear & Greed Index",
-    "value": 0.1,
-    "value_text": "10 dari 100",
-    "percentile": 1,
+    "value": 0.12,
+    "value_text": "12 dari 100",
+    "percentile": 3,
     "category": "rendah",
     "outside_train_range": false
    }
   ],
   "level": "tinggi",
   "narrative": {
-   "text": "Model penelitian memprediksi Bitcoin akan NAIK pada 19 Desember 2026 dengan probabilitas 0,6497, melampaui ambang 0,4768 sebesar 0,1729. Dua fitur teratas paling memengaruhi skor: Rata-rata harga 90 hari (US$70.649) memberikan pengaruh +10,0 poin persentase, dan Sinyal MACD (US$-5.012,2) memberikan pengaruh +9,8 poin persentase. Namun, hasil ini tidak pasti dan bisa keliru. Model belum terbukti lebih baik dari tebakan acak. Ini bukan saran investasi.",
+   "text": "Model penelitian memprediksi Bitcoin akan NAIK pada 20 Desember 2026, dengan skor probabilitas 0,6433 melampaui ambang 0,4768. Rata-rata harga 90 hari sebesar US$70.270 (kategori tinggi) memberikan pengaruh +10,1 poin persentase, sementara Sinyal MACD US$-4.861,2 (kategori rendah) berkontribusi +9,5 poin persentase terhadap skor model. Fitur ketiga, Histogram MACD US$+603,8, memiliki pengaruh -2,3 poin persentase. Model belum terbukti lebih baik dari tebakan acak. Hasil ini tidak pasti dan bisa keliru. Ini bukan saran investasi.",
    "source": "llm",
-   "attempts": 2,
+   "attempts": 1,
    "temperature": null
   },
   "news_source": "cryptocompare"

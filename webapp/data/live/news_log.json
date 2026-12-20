@@ -1790,5 +1790,28 @@
    "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-19": {
+  "titles": [
+   "Bitcoin climbs above $47,000 as dormant wallets stir, exchange curbs tighten",
+   "Bitcoin Fear and Greed Index Hits a 10-Year Low as Investors Capitulate",
+   "Bitcoin Options Market Reveals the Odds of a $100,000 Recovery in 2027",
+   "Is Bitcoin a Good Investment in 2027 After the Market Crash?",
+   "Bitcoin Mining Stocks Face New Electricity Cost Risks in Texas"
+  ],
+  "scores": {
+   "pemahaman": -2,
+   "detail": -1,
+   "bullbear": 2,
+   "mean": -0.3333333333333333
+  },
+  "urls": [
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
+   "https://coinpaper.com/40825/bitcoin-fear-and-greed-index-hits-a-10-year-low-as-investors-capitulate",
+   "https://coinpaper.com/40821/bitcoin-options-market-reveals-the-odds-of-a-100-000-recovery-in-2027",
+   "https://coinpaper.com/40817/is-bitcoin-a-good-investment-in-2027-after-the-market-crash",
+   "https://coinpaper.com/40815/bitcoin-mining-stocks-face-new-electricity-cost-risks-in-texas"
+  ],
+  "source": "cryptocompare"
  }
 }
