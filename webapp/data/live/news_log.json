@@ -1813,5 +1813,28 @@
    "https://coinpaper.com/40815/bitcoin-mining-stocks-face-new-electricity-cost-risks-in-texas"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-20": {
+  "titles": [
+   "O'Beirne to Ship Hashstone Test Builds for Bitcoin (BTC) Across Three Implementations",
+   "Bitcoin (BTC) ETFs Bleed $900 Million in Weekly Outflows",
+   "Michael Saylor Signals Eighth Weekly Bitcoin (BTC) Purchase for Strategy",
+   "Japanese Rates Hit 31-Year High, Pressuring Bitcoin (BTC) Down 1.2%",
+   "Why analysts are seeing Bitcoin’s fall to $45K as the perfect setup to 2027’s rebound"
+  ],
+  "scores": {
+   "pemahaman": -2,
+   "detail": 0,
+   "bullbear": -2,
+   "mean": -1.3333333333333333
+  },
+  "urls": [
+   "https://en.coinotag.com/bitcoin-btc-hashstone-post-quantum-proposal-james-o-beirne",
+   "https://en.coinotag.com/bitcoin-etfs-900-million-weekly-outflows",
+   "https://en.coinotag.com/michael-saylor-eighth-weekly-bitcoin-purchase-strategy",
+   "https://en.coinotag.com/bitcoin-japanese-rates-31-year-high",
+   "https://ambcrypto.com/why-analysts-are-seeing-bitcoins-fall-to-45k-as-the-perfect-setup-to-2027s-rebound/"
+  ],
+  "source": "cryptocompare"
  }
 }

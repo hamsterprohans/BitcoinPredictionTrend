@@ -1,106 +1,106 @@
 {
- "as_of": "2026-12-19",
- "generated_at": "2026-12-20T00:31:53+00:00",
- "close": 47070.07,
- "change_pct": 2.93,
+ "as_of": "2026-12-20",
+ "generated_at": "2026-12-21T00:31:54+00:00",
+ "close": 46324.26,
+ "change_pct": -1.58,
  "inputs": {
-  "news_sentiment": -0.333,
-  "news_sentiment_raw": -0.333,
-  "headline_count": 41,
-  "fear_greed_index": 12.0
+  "news_sentiment": -1.333,
+  "news_sentiment_raw": -1.333,
+  "headline_count": 39,
+  "fear_greed_index": 13.0
  },
  "horizons": {
   "1": {
-   "prob": 0.6433387398719788,
+   "prob": 0.6360224485397339,
    "threshold": 0.4768124222755432,
    "direction": "NAIK",
-   "target_date": "2026-12-20"
+   "target_date": "2026-12-21"
   },
   "3": {
-   "prob": 0.5230754514535269,
+   "prob": 0.5226882298787435,
    "threshold": 0.5177493095397949,
    "direction": "NAIK",
-   "target_date": "2026-12-22"
+   "target_date": "2026-12-23"
   },
   "5": {
-   "prob": 0.5120485524336497,
+   "prob": 0.512196958065033,
    "threshold": 0.47828808426856995,
    "direction": "NAIK",
-   "target_date": "2026-12-24"
+   "target_date": "2026-12-25"
   },
   "7": {
-   "prob": 0.5029019018014272,
+   "prob": 0.5007900595664978,
    "threshold": 0.47223278880119324,
    "direction": "NAIK",
-   "target_date": "2026-12-26"
+   "target_date": "2026-12-27"
   },
   "15": {
-   "prob": 0.4458552102247874,
+   "prob": 0.44413206974665326,
    "threshold": 0.45957493782043457,
    "direction": "TURUN",
-   "target_date": "2027-01-03"
+   "target_date": "2027-01-04"
   },
   "20": {
-   "prob": 0.48209062218666077,
+   "prob": 0.4789506196975708,
    "threshold": 0.4715519845485687,
    "direction": "NAIK",
-   "target_date": "2027-01-08"
+   "target_date": "2027-01-09"
   },
   "25": {
-   "prob": 0.5010748207569122,
+   "prob": 0.5030186474323273,
    "threshold": 0.4579542577266693,
    "direction": "NAIK",
-   "target_date": "2027-01-13"
+   "target_date": "2027-01-14"
   },
   "30": {
-   "prob": 0.5060476164023081,
+   "prob": 0.507000466187795,
    "threshold": 0.4812179505825043,
    "direction": "NAIK",
-   "target_date": "2027-01-18"
+   "target_date": "2027-01-19"
   },
   "35": {
-   "prob": 0.49122461676597595,
+   "prob": 0.49280765652656555,
    "threshold": 0.42857804894447327,
    "direction": "NAIK",
-   "target_date": "2027-01-23"
+   "target_date": "2027-01-24"
   }
  },
  "explain": {
   "headlines": [
    {
-    "title": "Bitcoin climbs above $47,000 as dormant wallets stir, exchange curbs tighten",
-    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
-    "tone": "bullish"
-   },
-   {
-    "title": "Bitcoin Fear and Greed Index Hits a 10-Year Low as Investors Capitulate",
-    "url": "https://coinpaper.com/40825/bitcoin-fear-and-greed-index-hits-a-10-year-low-as-investors-capitulate",
-    "tone": "bearish"
-   },
-   {
-    "title": "Bitcoin Options Market Reveals the Odds of a $100,000 Recovery in 2027",
-    "url": "https://coinpaper.com/40821/bitcoin-options-market-reveals-the-odds-of-a-100-000-recovery-in-2027",
-    "tone": "bullish"
-   },
-   {
-    "title": "Is Bitcoin a Good Investment in 2027 After the Market Crash?",
-    "url": "https://coinpaper.com/40817/is-bitcoin-a-good-investment-in-2027-after-the-market-crash",
+    "title": "O'Beirne to Ship Hashstone Test Builds for Bitcoin (BTC) Across Three Implementations",
+    "url": "https://en.coinotag.com/bitcoin-btc-hashstone-post-quantum-proposal-james-o-beirne",
     "tone": "netral"
    },
    {
-    "title": "Bitcoin Mining Stocks Face New Electricity Cost Risks in Texas",
-    "url": "https://coinpaper.com/40815/bitcoin-mining-stocks-face-new-electricity-cost-risks-in-texas",
+    "title": "Bitcoin (BTC) ETFs Bleed $900 Million in Weekly Outflows",
+    "url": "https://en.coinotag.com/bitcoin-etfs-900-million-weekly-outflows",
     "tone": "bearish"
+   },
+   {
+    "title": "Michael Saylor Signals Eighth Weekly Bitcoin (BTC) Purchase for Strategy",
+    "url": "https://en.coinotag.com/michael-saylor-eighth-weekly-bitcoin-purchase-strategy",
+    "tone": "bullish"
+   },
+   {
+    "title": "Japanese Rates Hit 31-Year High, Pressuring Bitcoin (BTC) Down 1.2%",
+    "url": "https://en.coinotag.com/bitcoin-japanese-rates-31-year-high",
+    "tone": "bearish"
+   },
+   {
+    "title": "Why analysts are seeing Bitcoin’s fall to $45K as the perfect setup to 2027’s rebound",
+    "url": "https://ambcrypto.com/why-analysts-are-seeing-bitcoins-fall-to-45k-as-the-perfect-setup-to-2027s-rebound/",
+    "tone": "bullish"
    }
   ],
   "news_view": {
-   "role": "Sentimen berita berpengaruh +1,8 poin persentase pada skor model, mendorongnya ke arah naik (urutan ke-4 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
+   "role": "Sentimen berita berpengaruh +1,4 poin persentase pada skor model, mendorongnya ke arah naik (urutan ke-4 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
    "summary": {
-    "text": "Indeks Ketakutan dan Keserakahan Bitcoin mencapai level terendah dalam sepuluh tahun sementara para investor mengalami kapitulasi, dan saham-saham perusahaan penambangan Bitcoin menghadapi risiko biaya listrik baru di Texas.",
+    "text": "Dana dari Bitcoin ETF mengalami aliran keluar dalam jumlah besar selama seminggu, sementara suku bunga Jepang mencapai level tertinggi dalam tiga dekade dan Bitcoin mengalami penurunan harga.",
     "source": "llm"
    },
    "digest": {
-    "text": "Harga Bitcoin bergerak naik melampaui $47.000 sambil sejumlah dompet yang lama tidak aktif mulai bergerak dan pembatasan pertukaran semakin ketat, namun di sisi lain indeks Fear and Greed Bitcoin mencapai level terendah dalam 10 tahun yang menunjukkan kapitulasi investor. Pasar opsi Bitcoin menampilkan kemungkinan pemulihan menuju $100.000 pada tahun 2027, sementara sejumlah pihak mempertanyakan apakah Bitcoin merupakan investasi yang baik di tahun 2027 pasca kejatuhan pasar. Selain itu, saham perusahaan penambang Bitcoin menghadapi risiko biaya listrik baru di Texas. Nada pemberitaannya campuran, menggabungkan sinyal pergerakan harga dan aktivitas pasar yang positif dengan sentimen ketakutan investor dan tantangan operasional.",
+    "text": "Sejumlah perkembangan terjadi pada Bitcoin hari ini dengan berita yang bercampur. Perusahaan O'Beirne akan mengirimkan test builds Hashstone untuk Bitcoin di tiga implementasi berbeda, sementara Michael Saylor melakukan pembelian Bitcoin mingguan yang kedelapan sebagai bagian dari strateginya. Namun di sisi lain, Bitcoin mengalami tekanan penurunan 1,2% terkait kenaikan suku bunga Jepang yang mencapai level 31 tahun terakhir, dan ETF Bitcoin mencatat outflows mingguan sebesar $900 juta. Sejumlah analis memandang penurunan harga Bitcoin dalam konteks tren jangka panjang menjelang tahun 2027. Nada pemberitaannya adalah campuran, menggabungkan berita tentang pengembangan teknis dan akumulasi dengan laporan tentang tekanan harga dan aliran keluar dana.",
     "source": "llm"
    }
   },
@@ -108,94 +108,94 @@
    "has_news": true,
    "scores": {
     "pemahaman": -2,
-    "detail": -1,
-    "bullbear": 2,
-    "mean": -0.3333333333333333
+    "detail": 0,
+    "bullbear": -2,
+    "mean": -1.3333333333333333
    },
-   "used": -0.3333333333333333
+   "used": -1.3333333333333333
   },
   "contributions": [
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "delta_pp": 10.117
+    "delta_pp": 9.713
    },
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "delta_pp": 9.46
+    "delta_pp": 9.042
    },
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "delta_pp": -2.278
+    "delta_pp": -2.44
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "delta_pp": 1.783
-   },
-   {
-    "feature": "BB_width",
-    "label": "Lebar Bollinger",
-    "delta_pp": -1.758
+    "delta_pp": 1.381
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "delta_pp": 1.132
+    "delta_pp": 1.336
+   },
+   {
+    "feature": "BB_width",
+    "label": "Lebar Bollinger",
+    "delta_pp": -1.294
    },
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "delta_pp": 0.995
-   },
-   {
-    "feature": "Vol_7",
-    "label": "Volatilitas 7 hari",
-    "delta_pp": 0.99
+    "delta_pp": 1.293
    },
    {
     "feature": "fear_greed_index_scaled",
     "label": "Fear & Greed Index",
-    "delta_pp": 0.982
+    "delta_pp": 0.997
+   },
+   {
+    "feature": "Vol_7",
+    "label": "Volatilitas 7 hari",
+    "delta_pp": 0.934
    },
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "delta_pp": 0.563
-   },
-   {
-    "feature": "daily_return",
-    "label": "Return harian",
-    "delta_pp": 0.54
+    "delta_pp": 0.689
    },
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "delta_pp": -0.535
+    "delta_pp": -0.587
    },
    {
     "feature": "MACD",
     "label": "MACD",
-    "delta_pp": 0.375
+    "delta_pp": 0.212
+   },
+   {
+    "feature": "daily_return",
+    "label": "Return harian",
+    "delta_pp": 0.106
    }
   ],
   "features": [
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "value": 0.02929834100940143,
-    "value_text": "+2,93%",
-    "percentile": 86,
-    "category": "tinggi",
+    "value": -0.015844735136461452,
+    "value_text": "-1,58%",
+    "percentile": 22,
+    "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "value": 45607.6114859965,
-    "value_text": "US$45.608",
+    "value": 45416.49711201136,
+    "value_text": "US$45.416",
     "percentile": 88,
     "category": "tinggi",
     "outside_train_range": false
@@ -203,8 +203,8 @@
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "value": 52408.272914253066,
-    "value_text": "US$52.408",
+    "value": 51990.71431740716,
+    "value_text": "US$51.991",
     "percentile": 94,
     "category": "tinggi",
     "outside_train_range": false
@@ -212,8 +212,8 @@
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "value": 70270.07985706013,
-    "value_text": "US$70.270",
+    "value": 69823.62389856446,
+    "value_text": "US$69.824",
     "percentile": 100,
     "category": "tinggi",
     "outside_train_range": true
@@ -221,35 +221,35 @@
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "value": 0.026970506092788685,
-    "value_text": "2,70%",
-    "percentile": 46,
+    "value": 0.027458526203526974,
+    "value_text": "2,75%",
+    "percentile": 48,
     "category": "sedang",
     "outside_train_range": false
    },
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "value": 0.04460542031820592,
-    "value_text": "4,46%",
-    "percentile": 82,
+    "value": 0.043963638954460274,
+    "value_text": "4,40%",
+    "percentile": 80,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "value": 38.03004358047922,
-    "value_text": "38,0",
-    "percentile": 16,
+    "value": 36.5714757524678,
+    "value_text": "36,6",
+    "percentile": 12,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MACD",
     "label": "MACD",
-    "value": -4257.474097276216,
-    "value_text": "US$-4.257,5",
+    "value": -3993.582823817749,
+    "value_text": "US$-3.993,6",
     "percentile": 0,
     "category": "rendah",
     "outside_train_range": false
@@ -257,8 +257,8 @@
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "value": -4861.232576891532,
-    "value_text": "US$-4.861,2",
+    "value": -4687.702626276776,
+    "value_text": "US$-4.687,7",
     "percentile": 0,
     "category": "rendah",
     "outside_train_range": true
@@ -266,43 +266,43 @@
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "value": 603.758479615316,
-    "value_text": "US$+603,8",
-    "percentile": 96,
+    "value": 694.1198024590267,
+    "value_text": "US$+694,1",
+    "percentile": 98,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "BB_width",
     "label": "Lebar Bollinger",
-    "value": 0.4238678276515477,
-    "value_text": "42,4%",
-    "percentile": 88,
+    "value": 0.3727148819071612,
+    "value_text": "37,3%",
+    "percentile": 84,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "value": -0.3333333333333333,
-    "value_text": "-0,33",
-    "percentile": 22,
+    "value": -1.3333333333333333,
+    "value_text": "-1,33",
+    "percentile": 18,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "fear_greed_index_scaled",
     "label": "Fear & Greed Index",
-    "value": 0.12,
-    "value_text": "12 dari 100",
-    "percentile": 3,
+    "value": 0.13,
+    "value_text": "13 dari 100",
+    "percentile": 4,
     "category": "rendah",
     "outside_train_range": false
    }
   ],
   "level": "tinggi",
   "narrative": {
-   "text": "Model penelitian memprediksi Bitcoin akan NAIK pada 20 Desember 2026, dengan skor probabilitas 0,6433 melampaui ambang 0,4768. Rata-rata harga 90 hari sebesar US$70.270 (kategori tinggi) memberikan pengaruh +10,1 poin persentase, sementara Sinyal MACD US$-4.861,2 (kategori rendah) berkontribusi +9,5 poin persentase terhadap skor model. Fitur ketiga, Histogram MACD US$+603,8, memiliki pengaruh -2,3 poin persentase. Model belum terbukti lebih baik dari tebakan acak. Hasil ini tidak pasti dan bisa keliru. Ini bukan saran investasi.",
+   "text": "Model penelitian memprediksi Bitcoin akan NAIK pada 21 Desember 2026, dengan skor probabilitas 0,6360 melampaui ambang 0,4768. Fitur paling memengaruhi adalah rata-rata harga 90 hari sebesar US$69.824 dengan pengaruh +9,7 poin persentase, diikuti sinyal MACD sebesar US$-4.687,7 dengan pengaruh +9,0 poin persentase. Histogram MACD bernilai US$+694,1 berkontribusi pengaruh -2,4 poin persentase. Model belum terbukti lebih baik dari tebakan acak. Ini bukan saran investasi. Hasil prediksi tidak pasti dan dapat keliru.",
    "source": "llm",
    "attempts": 1,
    "temperature": null
