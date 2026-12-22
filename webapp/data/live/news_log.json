@@ -1836,5 +1836,28 @@
    "https://ambcrypto.com/why-analysts-are-seeing-bitcoins-fall-to-45k-as-the-perfect-setup-to-2027s-rebound/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-21": {
+  "titles": [
+   "Bitcoin Fails to Join the AI Stock Rally as Investors Return to Technology Shares",
+   "Watching Bitcoin’s Ghost Fortune: Why Everyone Would Know if Satoshi Moved Bitcoin",
+   "Bitcoin (BTC) Slides to $45,000 With Monthly Loss Near 21%",
+   "Bitcoin rises over 4%, set for best day in over a week as risk sentiment surges",
+   "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh"
+  ],
+  "scores": {
+   "pemahaman": -3,
+   "detail": -2,
+   "bullbear": -2,
+   "mean": -2.3333333333333335
+  },
+  "urls": [
+   "https://coinpaper.com/41021/bitcoin-fails-to-join-the-ai-stock-rally-as-investors-return-to-technology-shares",
+   "https://news.bitcoin.com/featured/watching-bitcoins-ghost-fortune-why-everyone-would-know-if-satoshi-moved-bitcoin/",
+   "https://en.coinotag.com/bitcoin-btc-slides-to-45000-21-percent-monthly-loss",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846"
+  ],
+  "source": "cryptocompare"
  }
 }
