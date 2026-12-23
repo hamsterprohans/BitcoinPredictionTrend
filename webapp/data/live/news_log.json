@@ -1859,5 +1859,28 @@
    "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-22": {
+  "titles": [
+   "Mark Dow, Who Shorted Bitcoin (BTC) at the 2017 Top, Calls It Noise and Speculation",
+   "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally",
+   "Bitcoin surges, closing in on $49k and heading for its best day since February",
+   "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
+   "Bitcoin News Today: BTC Surges 7% After Anthropic Publishes Quantum Research"
+  ],
+  "scores": {
+   "pemahaman": 6,
+   "detail": 5,
+   "bullbear": 6,
+   "mean": 5.666666666666667
+  },
+  "urls": [
+   "https://en.coinotag.com/mark-dow-bitcoin-btc-noise-speculation-armstrong",
+   "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550",
+   "https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/",
+   "https://coinpaper.com/41094/bitcoin-news-today-btc-surges-7-after-anthropic-publishes-quantum-research"
+  ],
+  "source": "cryptocompare"
  }
 }
