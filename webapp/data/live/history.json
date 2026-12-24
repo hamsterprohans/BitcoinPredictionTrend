@@ -2837,7 +2837,10 @@
    "35": {
     "prob": 0.45872384309768677,
     "direction": "NAIK",
-    "threshold": 0.42857804894447327
+    "threshold": 0.42857804894447327,
+    "actual": "TURUN",
+    "correct": false,
+    "locked": true
    }
   }
  },
@@ -3209,7 +3212,10 @@
    "30": {
     "prob": 0.47108617424964905,
     "direction": "TURUN",
-    "threshold": 0.4812179505825043
+    "threshold": 0.4812179505825043,
+    "actual": "TURUN",
+    "correct": true,
+    "locked": true
    },
    "35": {
     "prob": 0.46524330973625183,
@@ -3566,7 +3572,10 @@
    "25": {
     "prob": 0.4641943871974945,
     "direction": "NAIK",
-    "threshold": 0.4579542577266693
+    "threshold": 0.4579542577266693,
+    "actual": "TURUN",
+    "correct": false,
+    "locked": true
    },
    "30": {
     "prob": 0.4756111303965251,
@@ -3908,7 +3917,10 @@
    "20": {
     "prob": 0.47468985120455426,
     "direction": "NAIK",
-    "threshold": 0.4715519845485687
+    "threshold": 0.4715519845485687,
+    "actual": "TURUN",
+    "correct": false,
+    "locked": true
    },
    "25": {
     "prob": 0.48740604519844055,
@@ -4235,7 +4247,10 @@
    "15": {
     "prob": 0.46110986669858295,
     "direction": "NAIK",
-    "threshold": 0.45957493782043457
+    "threshold": 0.45957493782043457,
+    "actual": "TURUN",
+    "correct": false,
+    "locked": true
    },
    "20": {
     "prob": 0.49951011935869855,
@@ -4739,7 +4754,10 @@
    "7": {
     "prob": 0.507016638914744,
     "direction": "NAIK",
-    "threshold": 0.47223278880119324
+    "threshold": 0.47223278880119324,
+    "actual": "NAIK",
+    "correct": true,
+    "locked": true
    },
    "15": {
     "prob": 0.4549471934636434,
@@ -4853,7 +4871,10 @@
    "5": {
     "prob": 0.5136407613754272,
     "direction": "NAIK",
-    "threshold": 0.47828808426856995
+    "threshold": 0.47828808426856995,
+    "actual": "NAIK",
+    "correct": true,
+    "locked": true
    },
    "7": {
     "prob": 0.5052010317643484,
@@ -4961,7 +4982,10 @@
    "3": {
     "prob": 0.5226882298787435,
     "direction": "NAIK",
-    "threshold": 0.5177493095397949
+    "threshold": 0.5177493095397949,
+    "actual": "NAIK",
+    "correct": true,
+    "locked": true
    },
    "5": {
     "prob": 0.512196958065033,
@@ -5063,7 +5087,10 @@
    "1": {
     "prob": 0.6418122053146362,
     "direction": "NAIK",
-    "threshold": 0.4768124222755432
+    "threshold": 0.4768124222755432,
+    "actual": "TURUN",
+    "correct": false,
+    "locked": true
    },
    "3": {
     "prob": 0.5145739416281382,
@@ -5102,6 +5129,58 @@
    },
    "35": {
     "prob": 0.490342120329539,
+    "direction": "NAIK",
+    "threshold": 0.42857804894447327
+   }
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "close": 46998.79,
+  "model_version": "v3_align",
+  "horizons": {
+   "1": {
+    "prob": 0.6413488388061523,
+    "direction": "NAIK",
+    "threshold": 0.4768124222755432
+   },
+   "3": {
+    "prob": 0.5109150807062784,
+    "direction": "TURUN",
+    "threshold": 0.5177493095397949
+   },
+   "5": {
+    "prob": 0.5095637241999308,
+    "direction": "NAIK",
+    "threshold": 0.47828808426856995
+   },
+   "7": {
+    "prob": 0.48691404859224957,
+    "direction": "NAIK",
+    "threshold": 0.47223278880119324
+   },
+   "15": {
+    "prob": 0.4444243808587392,
+    "direction": "TURUN",
+    "threshold": 0.45957493782043457
+   },
+   "20": {
+    "prob": 0.46946438153584796,
+    "direction": "TURUN",
+    "threshold": 0.4715519845485687
+   },
+   "25": {
+    "prob": 0.5077468554178873,
+    "direction": "NAIK",
+    "threshold": 0.4579542577266693
+   },
+   "30": {
+    "prob": 0.5009913643201193,
+    "direction": "NAIK",
+    "threshold": 0.4812179505825043
+   },
+   "35": {
+    "prob": 0.48827920357386273,
     "direction": "NAIK",
     "threshold": 0.42857804894447327
    }

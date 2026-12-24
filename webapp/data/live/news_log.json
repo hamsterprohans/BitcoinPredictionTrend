@@ -1882,5 +1882,28 @@
    "https://coinpaper.com/41094/bitcoin-news-today-btc-surges-7-after-anthropic-publishes-quantum-research"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-23": {
+  "titles": [
+   "Could XRP Become Quantum-Resistant Before Bitcoin and Ethereum?",
+   "Bitcoin price prediction — Here’s why its Santa rally odds face a reality check",
+   "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
+   "Strategy Stock: MSTR Surges 6% as Bitcoin Attempts a Recovery",
+   "Bitcoin jumps to $49K after Anthropic’s quantum report as House letter tells banks to catch up"
+  ],
+  "scores": {
+   "pemahaman": -2,
+   "detail": 0,
+   "bullbear": 2,
+   "mean": 0.0
+  },
+  "urls": [
+   "https://coinpaper.com/41169/could-xrp-become-quantum-resistant-before-bitcoin-and-ethereum",
+   "https://ambcrypto.com/bitcoin-price-prediction-heres-why-its-santa-rally-odds-face-a-reality-check/",
+   "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/",
+   "https://coinpaper.com/41163/strategy-stock-mstr-surges-6-as-bitcoin-attempts-a-recovery",
+   "https://ambcrypto.com/bitcoin-jumps-to-49k-after-anthropics-quantum-report-as-house-letter-tells-banks-to-catch-up/"
+  ],
+  "source": "cryptocompare"
  }
 }
