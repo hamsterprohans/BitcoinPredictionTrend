@@ -1905,5 +1905,28 @@
    "https://ambcrypto.com/bitcoin-jumps-to-49k-after-anthropics-quantum-report-as-house-letter-tells-banks-to-catch-up/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-24": {
+  "titles": [
+   "Arman Shirinyan Argues Bitcoin (BTC) Cycle Survives 62% Drop",
+   "Bitcoin gets some breathing room as crypto liquidations hit $204M, but is it enough?",
+   "BitOK Unable to Confirm Purchases Behind $101.5M Bitcoin (BTC) Darknet Flow",
+   "Bitcoin’s Declining Momentum Puts $41K Support and $30K Risk in Focus",
+   "Ethereum’s Outperformance of Bitcoin Hinges on ETF Flows and Quantum Security"
+  ],
+  "scores": {
+   "pemahaman": -3,
+   "detail": -2,
+   "bullbear": -3,
+   "mean": -2.6666666666666665
+  },
+  "urls": [
+   "https://en.coinotag.com/arman-shirinyan-bitcoin-btc-cycle-survives-62-drop",
+   "https://ambcrypto.com/bitcoin-gets-some-breathing-room-as-crypto-liquidations-hit-204m-but-is-it-enough/",
+   "https://en.coinotag.com/bitok-unable-confirm-purchases-101-5m-bitcoin-darknet-flow",
+   "https://www.investing.com/analysis/bitcoins-declining-momentum-puts-41k-support-and-30k-risk-in-focus-200693701",
+   "https://www.investing.com/analysis/ethereums-outperformance-of-bitcoin-hinges-on-etf-flows-and-quantum-security-200693808"
+  ],
+  "source": "cryptocompare"
  }
 }
