@@ -1928,5 +1928,28 @@
    "https://www.investing.com/analysis/ethereums-outperformance-of-bitcoin-hinges-on-etf-flows-and-quantum-security-200693808"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-25": {
+  "titles": [
+   "Bitcoin ETFs end holiday week with net inflows after $282M Christmas Eve haul",
+   "Is There a Risk of a New Bottom in Bitcoin? Glassnode Examines 7 Past Crashes!",
+   "Whale Swaps 2,617.5 Bitcoin for Ethereum (ETH) via THORChain",
+   "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
+   "Arthur Hayes Warns a 1929-Style Crash Could Send Bitcoin to $10,000, but Expects Stimulus to Follow"
+  ],
+  "scores": {
+   "pemahaman": -2,
+   "detail": -1,
+   "bullbear": 3,
+   "mean": 0.0
+  },
+  "urls": [
+   "https://www.cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow/",
+   "https://en.bitcoinsistemi.com/is-there-a-risk-of-a-new-bottom-in-bitcoin-glassnode-examines-7-past-crashes/",
+   "https://en.coinotag.com/whale-swaps-2617-5-btc-for-eth-via-thorchain",
+   "https://zycrypto.com/bitcoin-far-from-bernstein-125000-target/",
+   "https://zycrypto.com/arthur-hayes-bitcoin-10000-1929-style-crash/"
+  ],
+  "source": "cryptocompare"
  }
 }
