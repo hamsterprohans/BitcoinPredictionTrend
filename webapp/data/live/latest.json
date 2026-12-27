@@ -1,106 +1,106 @@
 {
- "as_of": "2026-12-25",
- "generated_at": "2026-12-26T00:31:45+00:00",
- "close": 49891.29,
- "change_pct": 1.37,
+ "as_of": "2026-12-26",
+ "generated_at": "2026-12-27T00:31:50+00:00",
+ "close": 49267.26,
+ "change_pct": -1.25,
  "inputs": {
-  "news_sentiment": 0.0,
-  "news_sentiment_raw": 0.0,
-  "headline_count": 37,
+  "news_sentiment": -1.333,
+  "news_sentiment_raw": -1.333,
+  "headline_count": 39,
   "fear_greed_index": 15.0
  },
  "horizons": {
   "1": {
-   "prob": 0.6438905000686646,
+   "prob": 0.6357300281524658,
    "threshold": 0.4768124222755432,
    "direction": "NAIK",
-   "target_date": "2026-12-26"
+   "target_date": "2026-12-27"
   },
   "3": {
-   "prob": 0.49847860137621564,
+   "prob": 0.4889139036337535,
    "threshold": 0.5177493095397949,
    "direction": "TURUN",
-   "target_date": "2026-12-28"
+   "target_date": "2026-12-29"
   },
   "5": {
-   "prob": 0.5032344957192739,
+   "prob": 0.5049720903237661,
    "threshold": 0.47828808426856995,
    "direction": "NAIK",
-   "target_date": "2026-12-30"
+   "target_date": "2026-12-31"
   },
   "7": {
-   "prob": 0.4788844982783,
+   "prob": 0.47615377108256024,
    "threshold": 0.47223278880119324,
    "direction": "NAIK",
-   "target_date": "2027-01-01"
+   "target_date": "2027-01-02"
   },
   "15": {
-   "prob": 0.45318777362505597,
+   "prob": 0.4561360577742259,
    "threshold": 0.45957493782043457,
    "direction": "TURUN",
-   "target_date": "2027-01-09"
+   "target_date": "2027-01-10"
   },
   "20": {
-   "prob": 0.46221084396044415,
+   "prob": 0.459761510292689,
    "threshold": 0.4715519845485687,
    "direction": "TURUN",
-   "target_date": "2027-01-14"
+   "target_date": "2027-01-15"
   },
   "25": {
-   "prob": 0.5084217488765717,
+   "prob": 0.5068362355232239,
    "threshold": 0.4579542577266693,
    "direction": "NAIK",
-   "target_date": "2027-01-19"
+   "target_date": "2027-01-20"
   },
   "30": {
-   "prob": 0.48939759532610577,
+   "prob": 0.4912448426087697,
    "threshold": 0.4812179505825043,
    "direction": "NAIK",
-   "target_date": "2027-01-24"
+   "target_date": "2027-01-25"
   },
   "35": {
-   "prob": 0.4885305066903432,
+   "prob": 0.49337972203890484,
    "threshold": 0.42857804894447327,
    "direction": "NAIK",
-   "target_date": "2027-01-29"
+   "target_date": "2027-01-30"
   }
  },
  "explain": {
   "headlines": [
    {
-    "title": "Bitcoin ETFs end holiday week with net inflows after $282M Christmas Eve haul",
-    "url": "https://www.cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow/",
-    "tone": "bullish"
+    "title": "Casascius owners pulled 2,218 BTC from 764 physical bitcoins this year",
+    "url": "https://www.cryptopolitan.com/casascius-holders-redeemed-2218-btc-2026/",
+    "tone": "netral"
    },
    {
-    "title": "Is There a Risk of a New Bottom in Bitcoin? Glassnode Examines 7 Past Crashes!",
-    "url": "https://en.bitcoinsistemi.com/is-there-a-risk-of-a-new-bottom-in-bitcoin-glassnode-examines-7-past-crashes/",
+    "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026",
+    "url": "https://news.bitcoin.com/price-predictions/from-10k-1-33-million-wildest-bitcoin-price-predictions-2026/",
+    "tone": "netral"
+   },
+   {
+    "title": "Is China Coming for the Entire Bitcoin Mining Supply Chain?",
+    "url": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/",
     "tone": "bearish"
    },
    {
-    "title": "Whale Swaps 2,617.5 Bitcoin for Ethereum (ETH) via THORChain",
-    "url": "https://en.coinotag.com/whale-swaps-2617-5-btc-for-eth-via-thorchain",
-    "tone": "bearish"
+    "title": "Bitcoin vs. S&P 500: Has BTC Lost Its Advantage Over Stocks?",
+    "url": "https://coinpaper.com/41370/bitcoin-vs-s-and-p-500-has-btc-lost-its-advantage-over-stocks",
+    "tone": "netral"
    },
    {
-    "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
-    "url": "https://zycrypto.com/bitcoin-far-from-bernstein-125000-target/",
-    "tone": "bullish"
-   },
-   {
-    "title": "Arthur Hayes Warns a 1929-Style Crash Could Send Bitcoin to $10,000, but Expects Stimulus to Follow",
-    "url": "https://zycrypto.com/arthur-hayes-bitcoin-10000-1929-style-crash/",
+    "title": "Casascius Collectors Redeem 761 Physical Bitcoin (BTC) Pieces in 2026",
+    "url": "https://en.coinotag.com/casascius-collectors-redeem-761-physical-bitcoin-btc-pieces-2026",
     "tone": "bearish"
    }
   ],
   "news_view": {
-   "role": "Sentimen berita berpengaruh +1,9 poin persentase pada skor model, mendorongnya ke arah naik (urutan ke-7 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
+   "role": "Sentimen berita berpengaruh +1,7 poin persentase pada skor model, mendorongnya ke arah naik (urutan ke-8 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
    "summary": {
-    "text": "Glassnode melakukan analisis terhadap tujuh kasus crash Bitcoin di masa lalu untuk memeriksa kemungkinan pembentukan dasar harga baru, sementara sejumlah paus besar melakukan pertukaran Bitcoin dengan Ethereum melalui THORChain, dan Arthur Hayes mengingatkan bahwa crash bergaya tahun 1929 berpotensi menurunkan Bitcoin ke level tertentu meski dia mengantisipasi stimulus ekonomi akan mengikuti.",
+    "text": "China diduga menargetkan seluruh rantai pasokan pertambangan Bitcoin. Sejumlah kolektor Casascius telah menukar potongan Bitcoin fisik mereka pada tahun 2026.",
     "source": "llm"
    },
    "digest": {
-    "text": "Bitcoin ETF mencatat aliran masuk bersih pada akhir pekan libur termasuk pemasukan sejumlah juta dolar pada Malam Natal, sementara analisis Glassnode meneliti kemungkinan dasar harga baru berdasarkan tujuh kecelakakan masa lalu. Dalam aktivitas pasar, seekor paus menukar sejumlah Bitcoin dengan Ethereum melalui THORChain, dan terdapat spekulasi apakah Bitcoin masih dapat mencapai target harga tertentu dalam waktu tersisa. Arthur Hayes memperingatkan kemungkinan crash bergaya 1929 yang bisa mendorong Bitcoin ke level yang jauh lebih rendah, meskipun dia mengantisipasi akan ada stimulus yang menyusul. Nada pemberitaannya campuran, dengan berita positif mengenai aliran dana ETF seimbang dengan peringatan risiko dan volatilitas dari para analis.",
+    "text": "Pemilik Casascius telah menarik sejumlah Bitcoin fisik tahun ini, dengan ratusan keping telah ditukarkan. Sejumlah prediksi harga Bitcoin untuk tahun 2026 berkisar dalam rentang yang sangat luas, mencerminkan beragamnya pandangan analis terhadap aset ini. Terdapat kekhawatiran mengenai kemungkinan intervensi China terhadap rantai pasokan penambangan Bitcoin. Selain itu, ada perbandingan tentang kinerja Bitcoin dibandingkan dengan S&P 500 dalam hal keuntungan investasi. Nada pemberitaannya campuran, menggabungkan aktivitas transaksi netral, spekulasi optimis tentang prediksi harga, kekhawatiran regulasi, dan pertanyaan kritis tentang performa relatif Bitcoin.",
     "source": "llm"
    }
   },
@@ -109,102 +109,102 @@
    "scores": {
     "pemahaman": -2,
     "detail": -1,
-    "bullbear": 3,
-    "mean": 0.0
+    "bullbear": -1,
+    "mean": -1.3333333333333333
    },
-   "used": 0.0
+   "used": -1.3333333333333333
   },
   "contributions": [
    {
+    "feature": "MACD",
+    "label": "MACD",
+    "delta_pp": 12.001
+   },
+   {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "delta_pp": 11.775
+    "delta_pp": 11.319
    },
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "delta_pp": 11.099
-   },
-   {
-    "feature": "MACD",
-    "label": "MACD",
-    "delta_pp": 10.743
-   },
-   {
-    "feature": "Vol_30",
-    "label": "Volatilitas 30 hari",
-    "delta_pp": 2.703
-   },
-   {
-    "feature": "MA7",
-    "label": "Rata-rata harga 7 hari",
-    "delta_pp": 2.494
-   },
-   {
-    "feature": "RSI14",
-    "label": "RSI 14 hari",
-    "delta_pp": 2.339
-   },
-   {
-    "feature": "news_sentiment",
-    "label": "Sentimen berita",
-    "delta_pp": 1.868
+    "delta_pp": 10.006
    },
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "delta_pp": -1.733
+    "delta_pp": -2.69
    },
    {
-    "feature": "fear_greed_index_scaled",
-    "label": "Fear & Greed Index",
-    "delta_pp": 1.058
+    "feature": "Vol_30",
+    "label": "Volatilitas 30 hari",
+    "delta_pp": 2.664
    },
    {
-    "feature": "BB_width",
-    "label": "Lebar Bollinger",
-    "delta_pp": -0.746
+    "feature": "MA7",
+    "label": "Rata-rata harga 7 hari",
+    "delta_pp": 2.614
+   },
+   {
+    "feature": "RSI14",
+    "label": "RSI 14 hari",
+    "delta_pp": 2.338
+   },
+   {
+    "feature": "news_sentiment",
+    "label": "Sentimen berita",
+    "delta_pp": 1.719
    },
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "delta_pp": -0.615
+    "delta_pp": -1.332
    },
    {
-    "feature": "daily_return",
-    "label": "Return harian",
-    "delta_pp": 0.159
+    "feature": "fear_greed_index_scaled",
+    "label": "Fear & Greed Index",
+    "delta_pp": 1.066
+   },
+   {
+    "feature": "BB_width",
+    "label": "Lebar Bollinger",
+    "delta_pp": -0.863
    },
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "delta_pp": -0.038
+    "delta_pp": -0.12
+   },
+   {
+    "feature": "daily_return",
+    "label": "Return harian",
+    "delta_pp": 0.078
    }
   ],
   "features": [
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "value": 0.013749772409466399,
-    "value_text": "+1,37%",
-    "percentile": 72,
-    "category": "tinggi",
+    "value": -0.012507726137368391,
+    "value_text": "-1,25%",
+    "percentile": 26,
+    "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "value": 47507.35438532395,
-    "value_text": "US$47.507",
-    "percentile": 90,
+    "value": 47821.23809532229,
+    "value_text": "US$47.821",
+    "percentile": 92,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "value": 49878.025273356514,
-    "value_text": "US$49.878",
+    "value": 49506.42065937288,
+    "value_text": "US$49.506",
     "percentile": 92,
     "category": "tinggi",
     "outside_train_range": false
@@ -212,8 +212,8 @@
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "value": 67775.64972507271,
-    "value_text": "US$67.776",
+    "value": 67385.3695909897,
+    "value_text": "US$67.385",
     "percentile": 100,
     "category": "tinggi",
     "outside_train_range": true
@@ -221,8 +221,8 @@
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "value": 0.03771985554839777,
-    "value_text": "3,77%",
+    "value": 0.038039158920302074,
+    "value_text": "3,80%",
     "percentile": 70,
     "category": "tinggi",
     "outside_train_range": false
@@ -230,7 +230,7 @@
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "value": 0.04696461184319103,
+    "value": 0.04696027283335648,
     "value_text": "4,70%",
     "percentile": 86,
     "category": "tinggi",
@@ -239,17 +239,17 @@
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "value": 49.22266206130691,
-    "value_text": "49,2",
-    "percentile": 48,
+    "value": 47.66887800759564,
+    "value_text": "47,7",
+    "percentile": 44,
     "category": "sedang",
     "outside_train_range": false
    },
    {
     "feature": "MACD",
     "label": "MACD",
-    "value": -2331.215652962652,
-    "value_text": "US$-2.331,2",
+    "value": -2026.9372952074482,
+    "value_text": "US$-2.026,9",
     "percentile": 4,
     "category": "rendah",
     "outside_train_range": false
@@ -257,8 +257,8 @@
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "value": -3516.4968680804523,
-    "value_text": "US$-3.516,5",
+    "value": -3218.584953505852,
+    "value_text": "US$-3.218,6",
     "percentile": 0,
     "category": "rendah",
     "outside_train_range": false
@@ -266,8 +266,8 @@
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "value": 1185.2812151178005,
-    "value_text": "US$+1.185,3",
+    "value": 1191.6476582984037,
+    "value_text": "US$+1.191,6",
     "percentile": 100,
     "category": "tinggi",
     "outside_train_range": false
@@ -275,8 +275,8 @@
    {
     "feature": "BB_width",
     "label": "Lebar Bollinger",
-    "value": 0.1476644613672822,
-    "value_text": "14,8%",
+    "value": 0.1533373907903272,
+    "value_text": "15,3%",
     "percentile": 32,
     "category": "rendah",
     "outside_train_range": false
@@ -284,10 +284,10 @@
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "value": 0.0,
-    "value_text": "+0,00",
-    "percentile": 46,
-    "category": "sedang",
+    "value": -1.3333333333333333,
+    "value_text": "-1,33",
+    "percentile": 18,
+    "category": "rendah",
     "outside_train_range": false
    },
    {
@@ -302,9 +302,9 @@
   ],
   "level": "tinggi",
   "narrative": {
-   "text": "Model penelitian memprediksi arah NAIK untuk Bitcoin pada 26 Desember 2026, dengan skor probabilitas 0,6439 (tingkat keyakinan tinggi). Fitur yang paling memengaruhi skor adalah Sinyal MACD dengan pengaruh +11,8 poin persentase dan Rata-rata harga 90 hari dengan pengaruh +11,1 poin persentase. Namun, AUC uji historis mencapai hanya 0,4871, menunjukkan performa lemah. Model belum terbukti lebih baik dari tebakan acak. Hasil ini tidak pasti dan bisa keliru. Ini bukan saran investasi.",
+   "text": "Model penelitian memprediksi Bitcoin akan bergerak NAIK pada 27 Desember 2026 dengan probabilitas 0,6357 dan tingkat keyakinan tinggi. Fitur yang paling memengaruhi skor model adalah MACD dengan pengaruh +12,0 poin persentase, Sinyal MACD dengan pengaruh +11,3 poin persentase, dan Rata-rata harga 90 hari dengan pengaruh +10,0 poin persentase. Namun, AUC uji historis hanya 0,4871, menunjukkan performa lemah. Model belum terbukti lebih baik dari tebakan acak. Hasil ini tidak pasti dan bisa keliru. Ini bukan saran investasi.",
    "source": "llm",
-   "attempts": 2,
+   "attempts": 1,
    "temperature": null
   },
   "news_source": "cryptocompare"
