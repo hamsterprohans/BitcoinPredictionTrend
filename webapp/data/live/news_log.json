@@ -1974,5 +1974,28 @@
    "https://en.coinotag.com/casascius-collectors-redeem-761-physical-bitcoin-btc-pieces-2026"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-27": {
+  "titles": [
+   "Strategy Stock Forecast: What Happens to MSTR If BTC Falls to $40,000?",
+   "Is Bitcoin’s 1.48M BTC ‘sell-off’ actually just a massive security upgrade?",
+   "Fed Minutes to Detail 12-0 Rate Hike Vote Weighing on Bitcoin (BTC)",
+   "Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000?",
+   "One market, two strategies: Why Bitcoin treasuries are moving in opposite directions"
+  ],
+  "scores": {
+   "pemahaman": -3,
+   "detail": -1,
+   "bullbear": -2,
+   "mean": -2.0
+  },
+  "urls": [
+   "https://coinpaper.com/41445/strategy-stock-forecast-what-happens-to-mstr-if-btc-falls-to-40-000",
+   "https://ambcrypto.com/is-bitcoins-1-48m-btc-sell-off-actually-just-a-massive-security-upgrade/",
+   "https://en.coinotag.com/fed-minutes-detail-12-0-rate-hike-vote-bitcoin-btc",
+   "https://coinpaper.com/41417/zcash-etf-beats-bitcoin-and-ethereum-funds-can-zec-reach-1-000",
+   "https://ambcrypto.com/one-market-two-strategies-why-bitcoin-treasuries-are-moving-in-opposite-directions/"
+  ],
+  "source": "cryptocompare"
  }
 }
