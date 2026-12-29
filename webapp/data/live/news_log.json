@@ -1997,5 +1997,28 @@
    "https://ambcrypto.com/one-market-two-strategies-why-bitcoin-treasuries-are-moving-in-opposite-directions/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-28": {
+  "titles": [
+   "Which Bitcoin Wallet Works for Sports Betting? Custody, Fees and Networks Compared",
+   "Nasdaq falls 0.8% as Bitcoin and gold drop after US strikes on Cuba",
+   "Golf Betting With Bitcoin: 9 Sportsbooks for the 2027 Masters",
+   "Bitcoin’s mining difficulty drops 14.6% – Is the market calling a bottom too early?",
+   "Strategy Raised $300 Million and Didn’t Buy a Single Bitcoin"
+  ],
+  "scores": {
+   "pemahaman": -3,
+   "detail": -2,
+   "bullbear": -3,
+   "mean": -2.6666666666666665
+  },
+  "urls": [
+   "https://bitzo.com/2026/12/which-bitcoin-wallet-works-for-sports-betting-custody-fees-and-networks-compared",
+   "https://www.cryptopolitan.com/tech-stocks-btc-gold-red-us-strikes-cuba/",
+   "https://bitzo.com/2026/12/golf-betting-with-bitcoin-9-sportsbooks-for-the-2027-masters",
+   "https://ambcrypto.com/bitcoins-mining-difficulty-drops-14-6-is-the-market-calling-a-bottom-too-early/",
+   "https://bitcoinist.com/strategy-bitcoin-buying-streak/"
+  ],
+  "source": "cryptocompare"
  }
 }
