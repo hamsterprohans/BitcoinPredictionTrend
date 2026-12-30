@@ -1,201 +1,201 @@
 {
- "as_of": "2026-12-28",
- "generated_at": "2026-12-29T00:31:39+00:00",
- "close": 48938.6,
- "change_pct": -0.45,
+ "as_of": "2026-12-29",
+ "generated_at": "2026-12-30T00:31:55+00:00",
+ "close": 48051.74,
+ "change_pct": -1.81,
  "inputs": {
-  "news_sentiment": -2.667,
-  "news_sentiment_raw": -2.667,
-  "headline_count": 41,
-  "fear_greed_index": 13.0
+  "news_sentiment": 1.333,
+  "news_sentiment_raw": 1.333,
+  "headline_count": 36,
+  "fear_greed_index": 12.0
  },
  "horizons": {
   "1": {
-   "prob": 0.6083074808120728,
+   "prob": 0.5961211323738098,
    "threshold": 0.4768124222755432,
    "direction": "NAIK",
-   "target_date": "2026-12-29"
+   "target_date": "2026-12-30"
   },
   "3": {
-   "prob": 0.47402961055437726,
+   "prob": 0.47089506189028424,
    "threshold": 0.5177493095397949,
    "direction": "TURUN",
-   "target_date": "2026-12-31"
+   "target_date": "2027-01-01"
   },
   "5": {
-   "prob": 0.5050143202145895,
+   "prob": 0.5045919617017111,
    "threshold": 0.47828808426856995,
    "direction": "NAIK",
-   "target_date": "2027-01-02"
+   "target_date": "2027-01-03"
   },
   "7": {
-   "prob": 0.47402991851170856,
+   "prob": 0.4739043215910594,
    "threshold": 0.47223278880119324,
    "direction": "NAIK",
-   "target_date": "2027-01-04"
+   "target_date": "2027-01-05"
   },
   "15": {
-   "prob": 0.46181278427441913,
+   "prob": 0.4621240496635437,
    "threshold": 0.45957493782043457,
    "direction": "NAIK",
-   "target_date": "2027-01-12"
+   "target_date": "2027-01-13"
   },
   "20": {
-   "prob": 0.45869356393814087,
+   "prob": 0.4586834708849589,
    "threshold": 0.4715519845485687,
    "direction": "TURUN",
-   "target_date": "2027-01-17"
+   "target_date": "2027-01-18"
   },
   "25": {
-   "prob": 0.5013750195503235,
+   "prob": 0.4985173245271047,
    "threshold": 0.4579542577266693,
    "direction": "NAIK",
-   "target_date": "2027-01-22"
+   "target_date": "2027-01-23"
   },
   "30": {
-   "prob": 0.49613575140635174,
+   "prob": 0.49979735414187115,
    "threshold": 0.4812179505825043,
    "direction": "NAIK",
-   "target_date": "2027-01-27"
+   "target_date": "2027-01-28"
   },
   "35": {
-   "prob": 0.497277170419693,
+   "prob": 0.49834704399108887,
    "threshold": 0.42857804894447327,
    "direction": "NAIK",
-   "target_date": "2027-02-01"
+   "target_date": "2027-02-02"
   }
  },
  "explain": {
   "headlines": [
    {
-    "title": "Which Bitcoin Wallet Works for Sports Betting? Custody, Fees and Networks Compared",
-    "url": "https://bitzo.com/2026/12/which-bitcoin-wallet-works-for-sports-betting-custody-fees-and-networks-compared",
+    "title": "VanEck Puts Bitcoin (BTC) Dip-Buying Edge at $1 Per $100 Over Three Months",
+    "url": "https://en.coinotag.com/vaneck-bitcoin-btc-dip-buying-edge-one-dollar-per-100",
+    "tone": "bullish"
+   },
+   {
+    "title": "Galaxy Digital's Thorn Links 1,012 Bitcoin (BTC) Redemption to a Single Holder",
+    "url": "https://en.coinotag.com/galaxy-thorn-1012-bitcoin-btc-redemption-single-holder",
     "tone": "netral"
    },
    {
-    "title": "Nasdaq falls 0.8% as Bitcoin and gold drop after US strikes on Cuba",
-    "url": "https://www.cryptopolitan.com/tech-stocks-btc-gold-red-us-strikes-cuba/",
-    "tone": "bearish"
-   },
-   {
-    "title": "Golf Betting With Bitcoin: 9 Sportsbooks for the 2027 Masters",
-    "url": "https://bitzo.com/2026/12/golf-betting-with-bitcoin-9-sportsbooks-for-the-2027-masters",
+    "title": "Strategy (MSTR) Buys 2,500 Bitcoin (BTC) in Four Weeks Through Dec. 27",
+    "url": "https://en.coinotag.com/strategy-buys-2500-bitcoin-btc-7-2-of-1-61b-raise",
     "tone": "bullish"
    },
    {
-    "title": "Bitcoin’s mining difficulty drops 14.6% – Is the market calling a bottom too early?",
-    "url": "https://ambcrypto.com/bitcoins-mining-difficulty-drops-14-6-is-the-market-calling-a-bottom-too-early/",
+    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+    "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "tone": "bullish"
    },
    {
-    "title": "Strategy Raised $300 Million and Didn’t Buy a Single Bitcoin",
-    "url": "https://bitcoinist.com/strategy-bitcoin-buying-streak/",
+    "title": "Satoshi Reemergence Risk Hangs Over Beleaguered Bitcoin",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/satoshi-reemergence-risk-hangs-over-beleaguered-bitcoin",
     "tone": "bearish"
    }
   ],
   "news_view": {
    "role": "Sentimen berita berpengaruh +1,7 poin persentase pada skor model, mendorongnya ke arah naik (urutan ke-9 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
    "summary": {
-    "text": "Pasar Nasdaq mengalami penurunan seiring dengan melemahnya harga Bitcoin dan emas setelah serangan militer Amerika Serikat terhadap Kuba. Sebuah strategi investasi berhasil mengumpulkan dana dalam jumlah besar namun tidak melakukan pembelian Bitcoin sama sekali.",
+    "text": "Sejumlah pihak mengkhawatirkan risiko yang terkait dengan kemungkinan munculnya kembali dompet Bitcoin milik Satoshi Nakamoto, pendiri Bitcoin yang sudah lama tidak aktif.",
     "source": "llm"
    },
    "digest": {
-    "text": "Sejumlah pemberitaan hari ini membahas penggunaan Bitcoin untuk taruhan olahraga, termasuk perbandingan dompet Bitcoin untuk taruhan olahraga dan sportsbook Bitcoin untuk ajang golf Masters 2027. Di sisi lain, pasar mengalami penurunan dengan Nasdaq jatuh 0.8% sejalan dengan penurunan Bitcoin dan emas setelah aksi militer AS di Kuba, sementara kesulitan penambangan Bitcoin mengalami penurunan sebesar 14.6%. Terdapat juga laporan bahwa suatu strategi berhasil mengumpulkan $300 juta namun tidak membeli satupun Bitcoin. Nada pemberitaannya bersifat campuran, menunjukkan tantangan pasar sekaligus perkembangan dalam aplikasi penggunaan Bitcoin.",
+    "text": "Hari ini terdapat beberapa pemberitaan tentang aktivitas pembelian dan kepemilikan Bitcoin dari berbagai pemain besar pasar, termasuk VanEck yang menerapkan strategi pembelian saat harga turun, Galaxy Digital yang menangani sejumlah redemption Bitcoin dari seorang pemegang, dan Strategy yang melakukan pembelian sejumlah Bitcoin dalam periode tertentu meskipun persentase kepemilikan Bitcoin per saham mengalami penurunan. Satu laporan lain menyebutkan risiko yang terkait dengan kemungkinan reemergensi Satoshi dalam konteks pasar Bitcoin yang sedang menghadapi tantangan. Nada pemberitaannya bercampur, menggabungkan aktivitas transaksi dan akumulasi dari institusi dengan isu risiko yang menggantung di pasar.",
     "source": "llm"
    }
   },
   "sentiment": {
    "has_news": true,
    "scores": {
-    "pemahaman": -3,
-    "detail": -2,
-    "bullbear": -3,
-    "mean": -2.6666666666666665
+    "pemahaman": -2,
+    "detail": 2,
+    "bullbear": 4,
+    "mean": 1.3333333333333333
    },
-   "used": -2.6666666666666665
+   "used": 1.3333333333333333
   },
   "contributions": [
    {
     "feature": "MACD",
     "label": "MACD",
-    "delta_pp": 13.485
+    "delta_pp": 13.151
    },
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "delta_pp": 10.988
+    "delta_pp": 10.68
    },
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "delta_pp": 9.501
+    "delta_pp": 8.51
    },
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "delta_pp": -5.01
+    "delta_pp": -5.645
    },
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "delta_pp": -4.175
+    "delta_pp": -4.553
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "delta_pp": 3.161
+    "delta_pp": 3.413
    },
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "delta_pp": 2.71
+    "delta_pp": 2.359
    },
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "delta_pp": 2.375
+    "delta_pp": 2.136
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "delta_pp": 1.742
+    "delta_pp": 1.679
    },
    {
     "feature": "fear_greed_index_scaled",
     "label": "Fear & Greed Index",
-    "delta_pp": 1.187
+    "delta_pp": 1.227
    },
    {
     "feature": "BB_width",
     "label": "Lebar Bollinger",
-    "delta_pp": -0.736
+    "delta_pp": -0.701
    },
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "delta_pp": -0.187
+    "delta_pp": 0.136
    },
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "delta_pp": -0.079
+    "delta_pp": -0.116
    }
   ],
   "features": [
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "value": -0.0045313799219381945,
-    "value_text": "-0,45%",
-    "percentile": 40,
-    "category": "sedang",
+    "value": -0.01812181975172089,
+    "value_text": "-1,81%",
+    "percentile": 20,
+    "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "value": 48794.598532283955,
-    "value_text": "US$48.795",
+    "value": 48789.09246493904,
+    "value_text": "US$48.789",
     "percentile": 92,
     "category": "tinggi",
     "outside_train_range": false
@@ -203,8 +203,8 @@
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "value": 48805.19574674829,
-    "value_text": "US$48.805",
+    "value": 48417.75117299182,
+    "value_text": "US$48.418",
     "percentile": 92,
     "category": "tinggi",
     "outside_train_range": false
@@ -212,8 +212,8 @@
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "value": 66617.6867701566,
-    "value_text": "US$66.618",
+    "value": 66222.93197291203,
+    "value_text": "US$66.223",
     "percentile": 100,
     "category": "tinggi",
     "outside_train_range": true
@@ -221,16 +221,16 @@
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "value": 0.03373376071267157,
-    "value_text": "3,37%",
-    "percentile": 62,
+    "value": 0.023933311839680164,
+    "value_text": "2,39%",
+    "percentile": 38,
     "category": "sedang",
     "outside_train_range": false
    },
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "value": 0.0469546849253504,
+    "value": 0.04696313708703949,
     "value_text": "4,70%",
     "percentile": 86,
     "category": "tinggi",
@@ -239,17 +239,17 @@
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "value": 46.787506036763276,
-    "value_text": "46,8",
-    "percentile": 40,
-    "category": "sedang",
+    "value": 44.3485484164267,
+    "value_text": "44,3",
+    "percentile": 32,
+    "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MACD",
     "label": "MACD",
-    "value": -1573.1905639288307,
-    "value_text": "US$-1.573,2",
+    "value": -1468.7650268108555,
+    "value_text": "US$-1.468,8",
     "percentile": 6,
     "category": "rendah",
     "outside_train_range": false
@@ -257,8 +257,8 @@
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "value": -2658.355021109088,
-    "value_text": "US$-2.658,4",
+    "value": -2420.4370222494417,
+    "value_text": "US$-2.420,4",
     "percentile": 2,
     "category": "rendah",
     "outside_train_range": false
@@ -266,45 +266,45 @@
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "value": 1085.1644571802572,
-    "value_text": "US$+1.085,2",
-    "percentile": 100,
+    "value": 951.6719954385862,
+    "value_text": "US$+951,7",
+    "percentile": 98,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "BB_width",
     "label": "Lebar Bollinger",
-    "value": 0.16134871373999649,
-    "value_text": "16,1%",
-    "percentile": 36,
-    "category": "sedang",
+    "value": 0.14949157181995307,
+    "value_text": "14,9%",
+    "percentile": 32,
+    "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "value": -2.6666666666666665,
-    "value_text": "-2,67",
-    "percentile": 10,
-    "category": "rendah",
+    "value": 1.3333333333333333,
+    "value_text": "+1,33",
+    "percentile": 72,
+    "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "fear_greed_index_scaled",
     "label": "Fear & Greed Index",
-    "value": 0.13,
-    "value_text": "13 dari 100",
-    "percentile": 4,
+    "value": 0.12,
+    "value_text": "12 dari 100",
+    "percentile": 3,
     "category": "rendah",
     "outside_train_range": false
    }
   ],
   "level": "tinggi",
   "narrative": {
-   "text": "Model penelitian memprediksi Bitcoin akan NAIK pada 29 Desember 2026, berdasarkan data 28 Desember 2026, dengan probabilitas 0,6083. Fitur MACD memberikan pengaruh +13,5 poin persentase, sementara rata-rata harga 90 hari dengan nilai US$66.618 berkontribusi +11,0 poin persentase. Sinyal MACD juga memengaruhi skor model dengan +9,5 poin persentase. Namun, AUC uji historis sebesar 0,4871 menunjukkan akurasi rendah. Model belum terbukti lebih baik dari tebakan acak. Hasil ini tidak pasti dan bisa keliru. Ini bukan saran investasi.",
+   "text": "Model penelitian memprediksi Bitcoin akan NAIK pada 30 Desember 2026, dengan skor probabilitas 0,5961 (ambang 0,4768). Fitur teratas paling memengaruhi skor model: MACD dengan pengaruh +13,2 poin persentase dan Rata-rata harga 90 hari dengan pengaruh +10,7 poin persentase. Sinyal MACD juga berkontribusi pengaruh +8,5 poin persentase. Namun, AUC uji historis 0,4871 menunjukkan performa terbatas. Model belum terbukti lebih baik dari tebakan acak. Hasil ini tidak pasti dan bisa keliru. Ini bukan saran investasi.",
    "source": "llm",
-   "attempts": 1,
+   "attempts": 2,
    "temperature": null
   },
   "news_source": "cryptocompare"

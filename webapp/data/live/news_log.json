@@ -2020,5 +2020,28 @@
    "https://bitcoinist.com/strategy-bitcoin-buying-streak/"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-29": {
+  "titles": [
+   "VanEck Puts Bitcoin (BTC) Dip-Buying Edge at $1 Per $100 Over Three Months",
+   "Galaxy Digital's Thorn Links 1,012 Bitcoin (BTC) Redemption to a Single Holder",
+   "Strategy (MSTR) Buys 2,500 Bitcoin (BTC) in Four Weeks Through Dec. 27",
+   "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "Satoshi Reemergence Risk Hangs Over Beleaguered Bitcoin"
+  ],
+  "scores": {
+   "pemahaman": -2,
+   "detail": 2,
+   "bullbear": 4,
+   "mean": 1.3333333333333333
+  },
+  "urls": [
+   "https://en.coinotag.com/vaneck-bitcoin-btc-dip-buying-edge-one-dollar-per-100",
+   "https://en.coinotag.com/galaxy-thorn-1012-bitcoin-btc-redemption-single-holder",
+   "https://en.coinotag.com/strategy-buys-2500-bitcoin-btc-7-2-of-1-61b-raise",
+   "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "https://www.bloomberg.com/news/newsletters/2026-12-29/satoshi-reemergence-risk-hangs-over-beleaguered-bitcoin"
+  ],
+  "source": "cryptocompare"
  }
 }
