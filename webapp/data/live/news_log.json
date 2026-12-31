@@ -2043,5 +2043,28 @@
    "https://www.bloomberg.com/news/newsletters/2026-12-29/satoshi-reemergence-risk-hangs-over-beleaguered-bitcoin"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-30": {
+  "titles": [
+   "Bitcoin.Tax Invalidates Cloud Keys After 12-Day Breach of Bitcoin (BTC) Tax Records",
+   "Bitcoin catches a break, climbs over 3% to snap a four-day losing streak",
+   "Waystone Drops secp256k1 Ban in Bitcoin (BTC) Quantum Upgrade Plan",
+   "Analyst sees Bitcoin's unrealized profit and loss flip to losses",
+   "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal"
+  ],
+  "scores": {
+   "pemahaman": -2,
+   "detail": -1,
+   "bullbear": 2,
+   "mean": -0.3333333333333333
+  },
+  "urls": [
+   "https://en.coinotag.com/bitcoin-tax-invalidates-cloud-keys-after-12-day-breach",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108",
+   "https://en.coinotag.com/waystone-bitcoin-btc-standalone-secp256k1-revision",
+   "https://www.cryptopolitan.com/bitcoin-net-unrealized-loss-cryptoquant/",
+   "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+  ],
+  "source": "cryptocompare"
  }
 }
