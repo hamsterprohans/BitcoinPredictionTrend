@@ -2066,5 +2066,28 @@
    "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
   ],
   "source": "cryptocompare"
+ },
+ "2026-12-31": {
+  "titles": [
+   "Bitcoin gives up earlier gains, on track for worst year since 2022 with 43% loss",
+   "Bitcoin (BTC) Reclaimed $50,000 on Christmas After NSA Warning on AI",
+   "Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed",
+   "Fed Minutes Point to More Hikes while Bitcoin Demand Weakens",
+   "BlackRock-Led Tokenization Pulls Bitcoin (BTC) Industry Back to New York"
+  ],
+  "scores": {
+   "pemahaman": -6,
+   "detail": -3,
+   "bullbear": -4,
+   "mean": -4.333333333333333
+  },
+  "urls": [
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469",
+   "https://en.coinotag.com/bitcoin-reclaims-50000-christmas-after-nsa-ai-warning",
+   "https://seekingalpha.com/news/4687864-financial-markets-2026-review-stocks-surge-damped-bitcoin-melted-treasury-yields-climbed?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=news",
+   "https://www.cryptopolitan.com/fed-minutes-hikes-bitcoin-demand-weakens/",
+   "https://en.coinotag.com/wall-street-tokenization-pulls-crypto-back-to-new-york"
+  ],
+  "source": "cryptocompare"
  }
 }
