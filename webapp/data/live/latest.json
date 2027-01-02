@@ -1,102 +1,102 @@
 {
- "as_of": "2026-12-31",
- "generated_at": "2027-01-01T00:32:05+00:00",
- "close": 49262.85,
- "change_pct": -1.19,
+ "as_of": "2027-01-01",
+ "generated_at": "2027-01-02T00:31:44+00:00",
+ "close": 47262.62,
+ "change_pct": -4.06,
  "inputs": {
-  "news_sentiment": -4.333,
-  "news_sentiment_raw": -4.333,
-  "headline_count": 36,
+  "news_sentiment": -5.667,
+  "news_sentiment_raw": -5.667,
+  "headline_count": 38,
   "fear_greed_index": 19.0
  },
  "horizons": {
   "1": {
-   "prob": 0.5606249570846558,
+   "prob": 0.5481882095336914,
    "threshold": 0.4768124222755432,
    "direction": "NAIK",
-   "target_date": "2027-01-01"
+   "target_date": "2027-01-02"
   },
   "3": {
-   "prob": 0.47181860605875653,
+   "prob": 0.4765288829803467,
    "threshold": 0.5177493095397949,
    "direction": "TURUN",
-   "target_date": "2027-01-03"
+   "target_date": "2027-01-04"
   },
   "5": {
-   "prob": 0.5024974048137665,
+   "prob": 0.5058548053105673,
    "threshold": 0.47828808426856995,
    "direction": "NAIK",
-   "target_date": "2027-01-05"
+   "target_date": "2027-01-06"
   },
   "7": {
-   "prob": 0.4764322837193807,
+   "prob": 0.47953585783640545,
    "threshold": 0.47223278880119324,
    "direction": "NAIK",
-   "target_date": "2027-01-07"
+   "target_date": "2027-01-08"
   },
   "15": {
-   "prob": 0.47073353330294293,
+   "prob": 0.47864805658658344,
    "threshold": 0.45957493782043457,
    "direction": "NAIK",
-   "target_date": "2027-01-15"
+   "target_date": "2027-01-16"
   },
   "20": {
-   "prob": 0.4597550729910533,
+   "prob": 0.4624651372432709,
    "threshold": 0.4715519845485687,
    "direction": "TURUN",
-   "target_date": "2027-01-20"
+   "target_date": "2027-01-21"
   },
   "25": {
-   "prob": 0.4937836130460103,
+   "prob": 0.4926611582438151,
    "threshold": 0.4579542577266693,
    "direction": "NAIK",
-   "target_date": "2027-01-25"
+   "target_date": "2027-01-26"
   },
   "30": {
-   "prob": 0.49720343947410583,
+   "prob": 0.4974813262621562,
    "threshold": 0.4812179505825043,
    "direction": "NAIK",
-   "target_date": "2027-01-30"
+   "target_date": "2027-01-31"
   },
   "35": {
-   "prob": 0.49930686752001446,
+   "prob": 0.5011370579401652,
    "threshold": 0.42857804894447327,
    "direction": "NAIK",
-   "target_date": "2027-02-04"
+   "target_date": "2027-02-05"
   }
  },
  "explain": {
   "headlines": [
    {
-    "title": "Bitcoin gives up earlier gains, on track for worst year since 2022 with 43% loss",
-    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469",
-    "tone": "bearish"
-   },
-   {
-    "title": "Bitcoin (BTC) Reclaimed $50,000 on Christmas After NSA Warning on AI",
-    "url": "https://en.coinotag.com/bitcoin-reclaims-50000-christmas-after-nsa-ai-warning",
+    "title": "If Bitcoin (BTC) Matches the 134-Day Bear Floor, CryptoQuant Sees Mid-April Recovery",
+    "url": "https://en.coinotag.com/bitcoin-btc-realized-price-mid-april-2027-cryptoquant",
     "tone": "bullish"
    },
    {
-    "title": "Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed",
-    "url": "https://seekingalpha.com/news/4687864-financial-markets-2026-review-stocks-surge-damped-bitcoin-melted-treasury-yields-climbed?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=news",
+    "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
     "tone": "bearish"
    },
    {
-    "title": "Fed Minutes Point to More Hikes while Bitcoin Demand Weakens",
-    "url": "https://www.cryptopolitan.com/fed-minutes-hikes-bitcoin-demand-weakens/",
+    "title": "Why is Bitcoin Falling? Allegations that Trump Decided to Attack Iran Are Making Headlines",
+    "url": "https://en.bitcoinsistemi.com/why-is-bitcoin-falling-allegations-that-trump-decided-to-attack-iran-are-making-headlines/",
     "tone": "bearish"
    },
    {
-    "title": "BlackRock-Led Tokenization Pulls Bitcoin (BTC) Industry Back to New York",
-    "url": "https://en.coinotag.com/wall-street-tokenization-pulls-crypto-back-to-new-york",
-    "tone": "bullish"
+    "title": "Bitcoin Crashes Below $48K, Wiping Out $150M in Longs as US-Iran Tensions Escalate",
+    "url": "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/",
+    "tone": "bearish"
+   },
+   {
+    "title": "Play Baccarat With Bitcoin on Dexsport: Live Tables, Commission and Side Bets",
+    "url": "https://bitzo.com/2026/12/play-baccarat-with-bitcoin-on-dexsport-live-tables-commission-and-side-bets",
+    "tone": "netral"
    }
   ],
   "news_view": {
    "role": "Sentimen berita berpengaruh +1,2 poin persentase pada skor model, mendorongnya ke arah naik (urutan ke-10 dari 13 fitur); arah prediksi ini tidak terutama dibentuk oleh berita.",
    "summary": {
-    "text": "Bitcoin mengalami penurunan setelah kenaikan awalnya dan mencatatkan performa terburuk sejak tahun sebelumnya dengan kerugian signifikan. Permintaan terhadap Bitcoin melemah sementara otoritas moneter menunjukkan sinyal untuk terus menaikkan suku bunga.",
+    "text": "Bitcoin mengalami penurunan di awal tahun dengan konteks adanya kekhawatiran tentang kenaikan suku bunga, sementara secara terpisah terdapat laporan tentang ketegangan geopolitik antara Amerika Serikat dan Iran yang menjadi perbincangan di media.",
     "source": "llm"
    },
    "digest": {
@@ -107,95 +107,95 @@
   "sentiment": {
    "has_news": true,
    "scores": {
-    "pemahaman": -6,
-    "detail": -3,
-    "bullbear": -4,
-    "mean": -4.333333333333333
+    "pemahaman": -7,
+    "detail": -5,
+    "bullbear": -5,
+    "mean": -5.666666666666667
    },
-   "used": -4.333333333333333
+   "used": -5.666666666666667
   },
   "contributions": [
    {
-    "feature": "MACD",
-    "label": "MACD",
-    "delta_pp": 11.661
+    "feature": "MACD_Histogram",
+    "label": "Histogram MACD",
+    "delta_pp": -12.035
    },
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "delta_pp": 10.73
+    "delta_pp": 10.544
    },
    {
-    "feature": "MACD_Histogram",
-    "label": "Histogram MACD",
-    "delta_pp": -9.749
-   },
-   {
-    "feature": "MACD_Signal",
-    "label": "Sinyal MACD",
-    "delta_pp": 5.927
+    "feature": "MACD",
+    "label": "MACD",
+    "delta_pp": 10.292
    },
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "delta_pp": -5.909
+    "delta_pp": -5.923
+   },
+   {
+    "feature": "MACD_Signal",
+    "label": "Sinyal MACD",
+    "delta_pp": 4.895
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "delta_pp": 3.525
+    "delta_pp": 3.011
    },
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "delta_pp": 1.912
-   },
-   {
-    "feature": "fear_greed_index_scaled",
-    "label": "Fear & Greed Index",
-    "delta_pp": 1.389
+    "delta_pp": 1.932
    },
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "delta_pp": 1.298
+    "delta_pp": 1.565
+   },
+   {
+    "feature": "fear_greed_index_scaled",
+    "label": "Fear & Greed Index",
+    "delta_pp": 1.424
    },
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "delta_pp": 1.151
-   },
-   {
-    "feature": "BB_width",
-    "label": "Lebar Bollinger",
-    "delta_pp": -0.5
+    "delta_pp": 1.216
    },
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "delta_pp": 0.364
+    "delta_pp": 0.314
+   },
+   {
+    "feature": "BB_width",
+    "label": "Lebar Bollinger",
+    "delta_pp": -0.306
    },
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "delta_pp": -0.273
+    "delta_pp": 0.124
    }
   ],
   "features": [
    {
     "feature": "daily_return",
     "label": "Return harian",
-    "value": -0.011850574334254738,
-    "value_text": "-1,19%",
-    "percentile": 26,
+    "value": -0.04060332942539102,
+    "value_text": "-4,06%",
+    "percentile": 8,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MA7",
     "label": "Rata-rata harga 7 hari",
-    "value": 49203.822721657336,
-    "value_text": "US$49.204",
+    "value": 48828.29869852133,
+    "value_text": "US$48.828",
     "percentile": 92,
     "category": "tinggi",
     "outside_train_range": false
@@ -203,17 +203,17 @@
    {
     "feature": "MA30",
     "label": "Rata-rata harga 30 hari",
-    "value": 47748.93277156205,
-    "value_text": "US$47.749",
-    "percentile": 92,
+    "value": 47360.57849428415,
+    "value_text": "US$47.361",
+    "percentile": 90,
     "category": "tinggi",
     "outside_train_range": false
    },
    {
     "feature": "MA90",
     "label": "Rata-rata harga 90 hari",
-    "value": 65443.173567179525,
-    "value_text": "US$65.443",
+    "value": 65026.5788775952,
+    "value_text": "US$65.027",
     "percentile": 100,
     "category": "tinggi",
     "outside_train_range": true
@@ -221,17 +221,17 @@
    {
     "feature": "Vol_7",
     "label": "Volatilitas 7 hari",
-    "value": 0.019343663069920945,
-    "value_text": "1,93%",
-    "percentile": 26,
-    "category": "rendah",
+    "value": 0.023505424005393443,
+    "value_text": "2,35%",
+    "percentile": 38,
+    "category": "sedang",
     "outside_train_range": false
    },
    {
     "feature": "Vol_30",
     "label": "Volatilitas 30 hari",
-    "value": 0.04763694600837019,
-    "value_text": "4,76%",
+    "value": 0.048064374113803716,
+    "value_text": "4,81%",
     "percentile": 86,
     "category": "tinggi",
     "outside_train_range": false
@@ -239,35 +239,35 @@
    {
     "feature": "RSI14",
     "label": "RSI 14 hari",
-    "value": 48.3002345739232,
-    "value_text": "48,3",
-    "percentile": 46,
-    "category": "sedang",
+    "value": 42.84933298462684,
+    "value_text": "42,8",
+    "percentile": 28,
+    "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MACD",
     "label": "MACD",
-    "value": -1069.7901498692008,
-    "value_text": "US$-1.069,8",
-    "percentile": 10,
+    "value": -1094.406740205748,
+    "value_text": "US$-1.094,4",
+    "percentile": 8,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MACD_Signal",
     "label": "Sinyal MACD",
-    "value": -1959.272960876311,
-    "value_text": "US$-1.959,3",
-    "percentile": 4,
+    "value": -1786.2997167421986,
+    "value_text": "US$-1.786,3",
+    "percentile": 6,
     "category": "rendah",
     "outside_train_range": false
    },
    {
     "feature": "MACD_Histogram",
     "label": "Histogram MACD",
-    "value": 889.4828110071101,
-    "value_text": "US$+889,5",
+    "value": 691.8929765364505,
+    "value_text": "US$+691,9",
     "percentile": 98,
     "category": "tinggi",
     "outside_train_range": false
@@ -275,7 +275,7 @@
    {
     "feature": "BB_width",
     "label": "Lebar Bollinger",
-    "value": 0.16203100436007462,
+    "value": 0.16202601619553297,
     "value_text": "16,2%",
     "percentile": 38,
     "category": "sedang",
@@ -284,9 +284,9 @@
    {
     "feature": "news_sentiment",
     "label": "Sentimen berita",
-    "value": -4.333333333333333,
-    "value_text": "-4,33",
-    "percentile": 4,
+    "value": -5.666666666666667,
+    "value_text": "-5,67",
+    "percentile": 2,
     "category": "rendah",
     "outside_train_range": false
    },
@@ -302,7 +302,7 @@
   ],
   "level": "tinggi",
   "narrative": {
-   "text": "Model penelitian memprediksi Bitcoin akan NAIK pada 1 Januari 2027 berdasarkan data 31 Desember 2026, dengan skor probabilitas 0,5606 (melampaui ambang 0,4768). Fitur terpenting yang memengaruhi prediksi adalah MACD dengan pengaruh +11,7 poin persentase, diikuti rata-rata harga 90 hari dengan pengaruh +10,7 poin persentase. Histogram MACD berkontribusi dengan pengaruh -9,7 poin persentase. Namun, AUC uji historis 0,4871 menunjukkan performa terbatas. Model belum terbukti lebih baik dari tebakan acak. Hasil ini tidak pasti, dapat keliru, dan belum tentu terwujud. Ini bukan saran investasi.",
+   "text": "Model penelitian memprediksi Bitcoin akan NAIK pada 2 Januari 2027 dengan skor 0,5482 (ambang 0,4768). Fitur paling berpengaruh adalah Histogram MACD dengan pengaruh -12,0 poin persentase, diikuti Rata-rata harga 90 hari dengan pengaruh +10,5 poin persentase dan MACD dengan pengaruh +10,3 poin persentase. Namun, hasil ini tidak pasti dan bisa keliru. Model belum terbukti lebih baik dari tebakan acak. Ini bukan saran investasi.",
    "source": "llm",
    "attempts": 1,
    "temperature": null

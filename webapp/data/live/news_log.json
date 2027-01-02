@@ -2089,5 +2089,28 @@
    "https://en.coinotag.com/wall-street-tokenization-pulls-crypto-back-to-new-york"
   ],
   "source": "cryptocompare"
+ },
+ "2027-01-01": {
+  "titles": [
+   "If Bitcoin (BTC) Matches the 134-Day Bear Floor, CryptoQuant Sees Mid-April Recovery",
+   "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+   "Why is Bitcoin Falling? Allegations that Trump Decided to Attack Iran Are Making Headlines",
+   "Bitcoin Crashes Below $48K, Wiping Out $150M in Longs as US-Iran Tensions Escalate",
+   "Play Baccarat With Bitcoin on Dexsport: Live Tables, Commission and Side Bets"
+  ],
+  "scores": {
+   "pemahaman": -7,
+   "detail": -5,
+   "bullbear": -5,
+   "mean": -5.666666666666667
+  },
+  "urls": [
+   "https://en.coinotag.com/bitcoin-btc-realized-price-mid-april-2027-cryptoquant",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+   "https://en.bitcoinsistemi.com/why-is-bitcoin-falling-allegations-that-trump-decided-to-attack-iran-are-making-headlines/",
+   "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/",
+   "https://bitzo.com/2026/12/play-baccarat-with-bitcoin-on-dexsport-live-tables-commission-and-side-bets"
+  ],
+  "source": "cryptocompare"
  }
 }
